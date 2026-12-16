@@ -1,0 +1,1001 @@
+﻿Product_ID,Product_Name,Category,Store_Location,Stock_Quantity,Unit_Cost,Selling_Price,Units_Sold,Reorder_Level,Supplier,Inventory_Value,Stock_Status,Movement_Status,Inventory_Percentage,Cumulative_Percentage,ABC_Category
+P0176,Earphones,Electronics,Coimbatore,240,"₹ 1,481","₹ 1,960.21",21,30,Supplier C,"₹ 3,55,440",Sufficient Stock,Slow Moving,0.71%,0.71%,A
+P0182,USB Cable,Electronics,Trichy,242,"₹ 1,419","₹ 1,822.95",146,19,Supplier D,"₹ 3,43,398",Sufficient Stock,Fast Moving,0.69%,1.40%,A
+P0284,Earphones,Electronics,Chennai,245,"₹ 1,344","₹ 1,929.48",15,12,Supplier A,"₹ 3,29,280",Sufficient Stock,Slow Moving,0.66%,2.05%,A
+P0292,Keyboard,Electronics,Trichy,227,"₹ 1,447","₹ 1,748.61",145,12,Supplier C,"₹ 3,28,469",Sufficient Stock,Fast Moving,0.66%,2.71%,A
+P0506,USB Cable,Electronics,Chennai,227,"₹ 1,417","₹ 1,872.44",95,27,Supplier B,"₹ 3,21,659",Sufficient Stock,Medium Moving,0.64%,3.35%,A
+P0251,Earphones,Electronics,Trichy,229,"₹ 1,338","₹ 1,747.58",103,12,Supplier D,"₹ 3,06,402",Sufficient Stock,Fast Moving,0.61%,3.96%,A
+P0098,Earphones,Electronics,Coimbatore,243,"₹ 1,232","₹ 1,639.17",5,34,Supplier B,"₹ 2,99,376",Sufficient Stock,Slow Moving,0.60%,4.56%,A
+P0508,Charger,Electronics,Madurai,217,"₹ 1,352","₹ 1,574.24",131,17,Supplier C,"₹ 2,93,384",Sufficient Stock,Fast Moving,0.59%,5.15%,A
+P0910,Charger,Electronics,Madurai,219,"₹ 1,312","₹ 1,488.38",137,34,Supplier D,"₹ 2,87,328",Sufficient Stock,Fast Moving,0.57%,5.72%,A
+P0756,Mouse,Electronics,Coimbatore,250,"₹ 1,115","₹ 1,611.28",24,27,Supplier B,"₹ 2,78,750",Sufficient Stock,Slow Moving,0.56%,6.28%,A
+P0491,Keyboard,Electronics,Chennai,216,"₹ 1,226","₹ 1,510.71",65,32,Supplier B,"₹ 2,64,816",Sufficient Stock,Medium Moving,0.53%,6.81%,A
+P0969,Earphones,Electronics,Coimbatore,245,"₹ 1,063","₹ 1,439.37",81,34,Supplier D,"₹ 2,60,435",Sufficient Stock,Medium Moving,0.52%,7.33%,A
+P0645,USB Cable,Electronics,Madurai,180,"₹ 1,440","₹ 1,831.72",134,34,Supplier B,"₹ 2,59,200",Sufficient Stock,Fast Moving,0.52%,7.85%,A
+P0622,Charger,Electronics,Chennai,179,"₹ 1,442","₹ 1,929.53",147,19,Supplier A,"₹ 2,58,118",Sufficient Stock,Fast Moving,0.52%,8.36%,A
+P0282,Charger,Electronics,Trichy,213,"₹ 1,196","₹ 1,579.03",62,31,Supplier C,"₹ 2,54,748",Sufficient Stock,Medium Moving,0.51%,8.87%,A
+P0454,Keyboard,Electronics,Coimbatore,175,"₹ 1,453","₹ 1,842.91",2,13,Supplier C,"₹ 2,54,275",Sufficient Stock,Slow Moving,0.51%,9.38%,A
+P0716,Charger,Electronics,Coimbatore,189,"₹ 1,321","₹ 1,777.03",19,20,Supplier A,"₹ 2,49,669",Sufficient Stock,Slow Moving,0.50%,9.88%,A
+P0243,Mouse,Electronics,Madurai,189,"₹ 1,290","₹ 1,544.11",150,31,Supplier B,"₹ 2,43,810",Sufficient Stock,Fast Moving,0.49%,10.36%,A
+P0234,Earphones,Electronics,Madurai,184,"₹ 1,318","₹ 1,882.98",97,17,Supplier A,"₹ 2,42,512",Sufficient Stock,Medium Moving,0.48%,10.85%,A
+P0826,Mouse,Electronics,Madurai,240,"₹ 1,004","₹ 1,109.53",94,31,Supplier D,"₹ 2,40,960",Sufficient Stock,Medium Moving,0.48%,11.33%,A
+P0482,Keyboard,Electronics,Coimbatore,182,"₹ 1,308","₹ 1,920.77",74,14,Supplier B,"₹ 2,38,056",Sufficient Stock,Medium Moving,0.48%,11.81%,A
+P0889,Keyboard,Electronics,Madurai,210,"₹ 1,071","₹ 1,428.09",69,10,Supplier B,"₹ 2,24,910",Sufficient Stock,Medium Moving,0.45%,12.26%,A
+P0807,USB Cable,Electronics,Coimbatore,224,₹ 974,"₹ 1,135.03",34,18,Supplier C,"₹ 2,18,176",Sufficient Stock,Slow Moving,0.44%,12.69%,A
+P0125,Mouse,Electronics,Coimbatore,165,"₹ 1,315","₹ 1,861.31",10,11,Supplier C,"₹ 2,16,975",Sufficient Stock,Slow Moving,0.43%,13.12%,A
+P0768,Earphones,Electronics,Coimbatore,214,₹ 999,"₹ 1,104.70",118,23,Supplier B,"₹ 2,13,786",Sufficient Stock,Fast Moving,0.43%,13.55%,A
+P0555,USB Cable,Electronics,Chennai,244,₹ 874,"₹ 1,206.41",90,18,Supplier B,"₹ 2,13,256",Sufficient Stock,Medium Moving,0.43%,13.98%,A
+P0664,Keyboard,Electronics,Trichy,168,"₹ 1,235","₹ 1,561.11",121,12,Supplier A,"₹ 2,07,480",Sufficient Stock,Fast Moving,0.41%,14.39%,A
+P0752,Mouse,Electronics,Madurai,156,"₹ 1,324","₹ 1,464.68",96,25,Supplier A,"₹ 2,06,544",Sufficient Stock,Medium Moving,0.41%,14.80%,A
+P0160,Charger,Electronics,Coimbatore,180,"₹ 1,120","₹ 1,264.29",58,33,Supplier A,"₹ 2,01,600",Sufficient Stock,Medium Moving,0.40%,15.21%,A
+P0213,Earphones,Electronics,Madurai,150,"₹ 1,340","₹ 1,705.88",46,11,Supplier A,"₹ 2,01,000",Sufficient Stock,Slow Moving,0.40%,15.61%,A
+P0329,Keyboard,Electronics,Trichy,246,₹ 816,"₹ 1,031.14",143,25,Supplier D,"₹ 2,00,736",Sufficient Stock,Fast Moving,0.40%,16.01%,A
+P0028,Mouse,Electronics,Chennai,206,₹ 937,"₹ 1,049.66",140,27,Supplier A,"₹ 1,93,022",Sufficient Stock,Fast Moving,0.39%,16.40%,A
+P0828,Mouse,Electronics,Coimbatore,249,₹ 774,₹ 913.40,50,22,Supplier A,"₹ 1,92,726",Sufficient Stock,Medium Moving,0.38%,16.78%,A
+P0167,Charger,Electronics,Trichy,193,₹ 980,"₹ 1,345.00",144,28,Supplier C,"₹ 1,89,140",Sufficient Stock,Fast Moving,0.38%,17.16%,A
+P0961,Keyboard,Electronics,Trichy,150,"₹ 1,252","₹ 1,631.92",60,26,Supplier D,"₹ 1,87,800",Sufficient Stock,Medium Moving,0.38%,17.53%,A
+P0195,Charger,Electronics,Madurai,122,"₹ 1,454","₹ 1,636.10",46,34,Supplier D,"₹ 1,77,388",Sufficient Stock,Slow Moving,0.35%,17.89%,A
+P0709,Earphones,Electronics,Trichy,215,₹ 817,₹ 949.11,92,31,Supplier B,"₹ 1,75,655",Sufficient Stock,Medium Moving,0.35%,18.24%,A
+P0779,USB Cable,Electronics,Trichy,229,₹ 752,₹ 910.57,68,12,Supplier C,"₹ 1,72,208",Sufficient Stock,Medium Moving,0.34%,18.58%,A
+P0489,USB Cable,Electronics,Madurai,139,"₹ 1,235","₹ 1,503.82",50,15,Supplier A,"₹ 1,71,665",Sufficient Stock,Medium Moving,0.34%,18.93%,A
+P0543,Earphones,Electronics,Chennai,201,₹ 850,₹ 989.65,86,30,Supplier A,"₹ 1,70,850",Sufficient Stock,Medium Moving,0.34%,19.27%,A
+P0954,Earphones,Electronics,Madurai,147,"₹ 1,139","₹ 1,594.85",13,26,Supplier A,"₹ 1,67,433",Sufficient Stock,Slow Moving,0.33%,19.60%,A
+P0222,Keyboard,Electronics,Coimbatore,239,₹ 700,₹ 823.15,147,15,Supplier D,"₹ 1,67,300",Sufficient Stock,Fast Moving,0.33%,19.94%,A
+P0541,USB Cable,Electronics,Coimbatore,142,"₹ 1,175","₹ 1,757.10",123,28,Supplier C,"₹ 1,66,850",Sufficient Stock,Fast Moving,0.33%,20.27%,A
+P0547,Mouse,Electronics,Madurai,130,"₹ 1,257","₹ 1,692.02",132,31,Supplier A,"₹ 1,63,410",Sufficient Stock,Fast Moving,0.33%,20.60%,A
+P0187,Mouse,Electronics,Coimbatore,238,₹ 682,₹ 966.09,25,14,Supplier A,"₹ 1,62,316",Sufficient Stock,Slow Moving,0.32%,20.92%,A
+P0951,Earphones,Electronics,Trichy,117,"₹ 1,333","₹ 1,545.74",115,33,Supplier C,"₹ 1,55,961",Sufficient Stock,Fast Moving,0.31%,21.23%,A
+P0774,USB Cable,Electronics,Chennai,118,"₹ 1,313","₹ 1,646.44",0,32,Supplier C,"₹ 1,54,934",Sufficient Stock,Slow Moving,0.31%,21.54%,A
+P0971,Mouse,Electronics,Chennai,121,"₹ 1,276","₹ 1,746.95",1,23,Supplier D,"₹ 1,54,396",Sufficient Stock,Slow Moving,0.31%,21.85%,A
+P0672,Earphones,Electronics,Trichy,127,"₹ 1,182","₹ 1,533.06",133,15,Supplier B,"₹ 1,50,114",Sufficient Stock,Fast Moving,0.30%,22.15%,A
+P0457,Mouse,Electronics,Trichy,127,"₹ 1,152","₹ 1,419.54",53,10,Supplier A,"₹ 1,46,304",Sufficient Stock,Medium Moving,0.29%,22.44%,A
+P0328,Keyboard,Electronics,Chennai,215,₹ 674,₹ 974.74,115,10,Supplier D,"₹ 1,44,910",Sufficient Stock,Fast Moving,0.29%,22.73%,A
+P0273,Keyboard,Electronics,Trichy,219,₹ 645,₹ 945.50,36,27,Supplier D,"₹ 1,41,255",Sufficient Stock,Slow Moving,0.28%,23.01%,A
+P0560,Shampoo,Personal Care,Trichy,245,₹ 574,₹ 716.63,10,20,Supplier D,"₹ 1,40,630",Sufficient Stock,Slow Moving,0.28%,23.29%,A
+P0571,Jacket,Clothing,Coimbatore,238,₹ 590,₹ 653.68,65,13,Supplier C,"₹ 1,40,420",Sufficient Stock,Medium Moving,0.28%,23.57%,A
+P0281,Tea,Grocery,Trichy,239,₹ 586,₹ 713.79,149,16,Supplier C,"₹ 1,40,054",Sufficient Stock,Fast Moving,0.28%,23.85%,A
+P0110,Charger,Electronics,Coimbatore,123,"₹ 1,133","₹ 1,496.43",88,27,Supplier D,"₹ 1,39,359",Sufficient Stock,Medium Moving,0.28%,24.13%,A
+P0550,Face Wash,Personal Care,Coimbatore,234,₹ 592,₹ 733.48,149,18,Supplier B,"₹ 1,38,528",Sufficient Stock,Fast Moving,0.28%,24.41%,A
+P0769,USB Cable,Electronics,Madurai,148,₹ 919,"₹ 1,346.80",56,10,Supplier D,"₹ 1,36,012",Sufficient Stock,Medium Moving,0.27%,24.68%,A
+P0740,Flour,Grocery,Coimbatore,239,₹ 568,₹ 779.71,91,22,Supplier A,"₹ 1,35,752",Sufficient Stock,Medium Moving,0.27%,24.95%,A
+P0874,Mouse,Electronics,Coimbatore,158,₹ 851,₹ 986.91,109,21,Supplier B,"₹ 1,34,458",Sufficient Stock,Fast Moving,0.27%,25.22%,A
+P0760,Mouse,Electronics,Chennai,131,"₹ 1,023","₹ 1,491.57",29,33,Supplier D,"₹ 1,34,013",Sufficient Stock,Slow Moving,0.27%,25.49%,A
+P0088,Mouse,Electronics,Chennai,240,₹ 547,₹ 781.58,122,22,Supplier D,"₹ 1,31,280",Sufficient Stock,Fast Moving,0.26%,25.75%,A
+P0933,Mop,Home Care,Coimbatore,223,₹ 586,₹ 857.72,77,10,Supplier C,"₹ 1,30,678",Sufficient Stock,Medium Moving,0.26%,26.01%,A
+P0767,Toothpaste,Personal Care,Chennai,218,₹ 586,₹ 741.10,58,26,Supplier D,"₹ 1,27,748",Sufficient Stock,Medium Moving,0.26%,26.27%,A
+P0521,Sugar,Grocery,Trichy,232,₹ 550,₹ 708.33,92,24,Supplier A,"₹ 1,27,600",Sufficient Stock,Medium Moving,0.25%,26.52%,A
+P0656,Shampoo,Personal Care,Trichy,231,₹ 549,₹ 786.14,36,24,Supplier A,"₹ 1,26,819",Sufficient Stock,Slow Moving,0.25%,26.77%,A
+P0717,Mop,Home Care,Coimbatore,231,₹ 544,₹ 690.01,120,35,Supplier C,"₹ 1,25,664",Sufficient Stock,Fast Moving,0.25%,27.03%,A
+P0032,Lotion,Personal Care,Madurai,235,₹ 534,₹ 599.55,135,26,Supplier A,"₹ 1,25,490",Sufficient Stock,Fast Moving,0.25%,27.28%,A
+P0741,Tea,Grocery,Chennai,218,₹ 567,₹ 814.48,87,34,Supplier C,"₹ 1,23,606",Sufficient Stock,Medium Moving,0.25%,27.52%,A
+P0722,Detergent,Home Care,Coimbatore,220,₹ 560,₹ 836.43,8,14,Supplier B,"₹ 1,23,200",Sufficient Stock,Slow Moving,0.25%,27.77%,A
+P0128,Shirt,Clothing,Madurai,246,₹ 499,₹ 699.43,19,17,Supplier D,"₹ 1,22,754",Sufficient Stock,Slow Moving,0.25%,28.01%,A
+P0715,Sugar,Grocery,Trichy,219,₹ 559,₹ 730.49,71,26,Supplier A,"₹ 1,22,421",Sufficient Stock,Medium Moving,0.24%,28.26%,A
+P0976,Tea,Grocery,Chennai,231,₹ 524,₹ 617.50,53,30,Supplier D,"₹ 1,21,044",Sufficient Stock,Medium Moving,0.24%,28.50%,A
+P0924,Coffee,Grocery,Chennai,246,₹ 488,₹ 689.38,28,29,Supplier A,"₹ 1,20,048",Sufficient Stock,Slow Moving,0.24%,28.74%,A
+P0945,Detergent,Home Care,Chennai,220,₹ 545,₹ 750.89,135,24,Supplier D,"₹ 1,19,900",Sufficient Stock,Fast Moving,0.24%,28.98%,A
+P0371,Earphones,Electronics,Coimbatore,162,₹ 739,₹ 813.33,2,31,Supplier D,"₹ 1,19,718",Sufficient Stock,Slow Moving,0.24%,29.22%,A
+P0223,Lotion,Personal Care,Trichy,225,₹ 530,₹ 587.91,78,22,Supplier D,"₹ 1,19,250",Sufficient Stock,Medium Moving,0.24%,29.46%,A
+P0544,Sugar,Grocery,Chennai,237,₹ 502,₹ 565.07,111,17,Supplier C,"₹ 1,18,974",Sufficient Stock,Fast Moving,0.24%,29.70%,A
+P0930,Mop,Home Care,Coimbatore,243,₹ 489,₹ 722.50,132,24,Supplier B,"₹ 1,18,827",Sufficient Stock,Fast Moving,0.24%,29.93%,A
+P0684,Shampoo,Personal Care,Madurai,231,₹ 514,₹ 604.51,128,25,Supplier C,"₹ 1,18,734",Sufficient Stock,Fast Moving,0.24%,30.17%,A
+P0884,Sugar,Grocery,Coimbatore,223,₹ 531,₹ 780.83,71,19,Supplier C,"₹ 1,18,413",Sufficient Stock,Medium Moving,0.24%,30.41%,A
+P0793,Shirt,Clothing,Madurai,230,₹ 510,₹ 699.31,10,13,Supplier C,"₹ 1,17,300",Sufficient Stock,Slow Moving,0.23%,30.64%,A
+P0019,Mouse,Electronics,Chennai,224,₹ 523,₹ 593.22,145,25,Supplier A,"₹ 1,17,152",Sufficient Stock,Fast Moving,0.23%,30.87%,A
+P0617,Socks,Clothing,Chennai,245,₹ 478,₹ 664.67,101,19,Supplier A,"₹ 1,17,110",Sufficient Stock,Fast Moving,0.23%,31.11%,A
+P0927,Sugar,Grocery,Chennai,248,₹ 469,₹ 561.92,106,35,Supplier D,"₹ 1,16,312",Sufficient Stock,Fast Moving,0.23%,31.34%,A
+P0473,Cleaner,Home Care,Coimbatore,196,₹ 593,₹ 822.11,121,13,Supplier A,"₹ 1,16,228",Sufficient Stock,Fast Moving,0.23%,31.57%,A
+P0551,Toothpaste,Personal Care,Chennai,238,₹ 485,₹ 584.15,103,23,Supplier A,"₹ 1,15,430",Sufficient Stock,Fast Moving,0.23%,31.80%,A
+P0322,Keyboard,Electronics,Chennai,192,₹ 600,₹ 851.88,16,27,Supplier B,"₹ 1,15,200",Sufficient Stock,Slow Moving,0.23%,32.03%,A
+P0161,Soap,Home Care,Coimbatore,235,₹ 490,₹ 651.85,19,28,Supplier D,"₹ 1,15,150",Sufficient Stock,Slow Moving,0.23%,32.26%,A
+P0424,T-Shirt,Clothing,Madurai,219,₹ 523,₹ 603.41,25,33,Supplier D,"₹ 1,14,537",Sufficient Stock,Slow Moving,0.23%,32.49%,A
+P0697,USB Cable,Electronics,Madurai,154,₹ 743,₹ 968.26,147,22,Supplier A,"₹ 1,14,422",Sufficient Stock,Fast Moving,0.23%,32.72%,A
+P0231,Face Wash,Personal Care,Trichy,212,₹ 539,₹ 745.70,130,19,Supplier D,"₹ 1,14,268",Sufficient Stock,Fast Moving,0.23%,32.95%,A
+P0613,Toothpaste,Personal Care,Trichy,191,₹ 591,₹ 826.48,142,34,Supplier C,"₹ 1,12,881",Sufficient Stock,Fast Moving,0.23%,33.18%,A
+P0995,Sugar,Grocery,Chennai,209,₹ 539,₹ 683.90,143,16,Supplier B,"₹ 1,12,651",Sufficient Stock,Fast Moving,0.23%,33.40%,A
+P0615,Comb,Personal Care,Coimbatore,238,₹ 473,₹ 624.38,90,20,Supplier C,"₹ 1,12,574",Sufficient Stock,Medium Moving,0.22%,33.63%,A
+P0381,Mop,Home Care,Madurai,191,₹ 589,₹ 670.22,140,13,Supplier B,"₹ 1,12,499",Sufficient Stock,Fast Moving,0.22%,33.85%,A
+P0416,Comb,Personal Care,Madurai,204,₹ 549,₹ 630.31,146,34,Supplier D,"₹ 1,11,996",Sufficient Stock,Fast Moving,0.22%,34.07%,A
+P0236,Brush,Home Care,Madurai,223,₹ 502,₹ 656.35,15,27,Supplier C,"₹ 1,11,946",Sufficient Stock,Slow Moving,0.22%,34.30%,A
+P0320,Jacket,Clothing,Madurai,245,₹ 456,₹ 647.11,118,30,Supplier B,"₹ 1,11,720",Sufficient Stock,Fast Moving,0.22%,34.52%,A
+P0851,Jacket,Clothing,Chennai,239,₹ 464,₹ 607.33,144,21,Supplier D,"₹ 1,10,896",Sufficient Stock,Fast Moving,0.22%,34.74%,A
+P0183,Comb,Personal Care,Madurai,247,₹ 448,₹ 636.39,41,14,Supplier C,"₹ 1,10,656",Sufficient Stock,Slow Moving,0.22%,34.96%,A
+P0099,Brush,Home Care,Madurai,234,₹ 472,₹ 707.42,71,23,Supplier D,"₹ 1,10,448",Sufficient Stock,Medium Moving,0.22%,35.18%,A
+P0224,Keyboard,Electronics,Chennai,90,"₹ 1,224","₹ 1,484.15",12,29,Supplier D,"₹ 1,10,160",Sufficient Stock,Slow Moving,0.22%,35.40%,A
+P0368,Soap,Home Care,Coimbatore,221,₹ 496,₹ 610.54,72,27,Supplier D,"₹ 1,09,616",Sufficient Stock,Medium Moving,0.22%,35.62%,A
+P0066,Mop,Home Care,Madurai,191,₹ 571,₹ 739.61,139,18,Supplier D,"₹ 1,09,061",Sufficient Stock,Fast Moving,0.22%,35.84%,A
+P0578,Coffee,Grocery,Chennai,195,₹ 556,₹ 669.97,21,14,Supplier A,"₹ 1,08,420",Sufficient Stock,Slow Moving,0.22%,36.06%,A
+P0219,Charger,Electronics,Madurai,123,₹ 881,"₹ 1,088.98",118,14,Supplier C,"₹ 1,08,363",Sufficient Stock,Fast Moving,0.22%,36.27%,A
+P0819,USB Cable,Electronics,Madurai,89,"₹ 1,217","₹ 1,754.98",90,34,Supplier B,"₹ 1,08,313",Sufficient Stock,Medium Moving,0.22%,36.49%,A
+P0643,Mouse,Electronics,Trichy,133,₹ 812,₹ 971.27,58,14,Supplier D,"₹ 1,07,996",Sufficient Stock,Medium Moving,0.22%,36.71%,A
+P0478,Lotion,Personal Care,Madurai,199,₹ 540,₹ 751.79,45,14,Supplier A,"₹ 1,07,460",Sufficient Stock,Slow Moving,0.21%,36.92%,A
+P0841,Keyboard,Electronics,Chennai,79,"₹ 1,357","₹ 1,964.36",21,13,Supplier C,"₹ 1,07,203",Sufficient Stock,Slow Moving,0.21%,37.13%,A
+P0896,Tea,Grocery,Coimbatore,205,₹ 522,₹ 762.90,110,29,Supplier B,"₹ 1,07,010",Sufficient Stock,Fast Moving,0.21%,37.35%,A
+P0981,Cleaner,Home Care,Madurai,194,₹ 549,₹ 614.21,11,23,Supplier D,"₹ 1,06,506",Sufficient Stock,Slow Moving,0.21%,37.56%,A
+P0296,Jacket,Clothing,Chennai,248,₹ 426,₹ 576.65,83,35,Supplier D,"₹ 1,05,648",Sufficient Stock,Medium Moving,0.21%,37.77%,A
+P0524,T-Shirt,Clothing,Chennai,202,₹ 518,₹ 673.78,123,14,Supplier D,"₹ 1,04,636",Sufficient Stock,Fast Moving,0.21%,37.98%,A
+P0690,Earphones,Electronics,Coimbatore,140,₹ 747,₹ 864.00,81,32,Supplier C,"₹ 1,04,580",Sufficient Stock,Medium Moving,0.21%,38.19%,A
+P0370,Jacket,Clothing,Madurai,197,₹ 525,₹ 609.12,50,23,Supplier A,"₹ 1,03,425",Sufficient Stock,Medium Moving,0.21%,38.40%,A
+P0287,Rice,Grocery,Coimbatore,184,₹ 562,₹ 622.05,70,32,Supplier D,"₹ 1,03,408",Sufficient Stock,Medium Moving,0.21%,38.60%,A
+P0108,Detergent,Home Care,Chennai,191,₹ 540,₹ 653.67,34,35,Supplier D,"₹ 1,03,140",Sufficient Stock,Slow Moving,0.21%,38.81%,A
+P0677,Socks,Clothing,Madurai,204,₹ 505,₹ 652.76,9,30,Supplier D,"₹ 1,03,020",Sufficient Stock,Slow Moving,0.21%,39.01%,A
+P0994,Charger,Electronics,Coimbatore,154,₹ 662,₹ 825.87,87,10,Supplier B,"₹ 1,01,948",Sufficient Stock,Medium Moving,0.20%,39.22%,A
+P0806,Tea,Grocery,Chennai,187,₹ 544,₹ 782.33,147,15,Supplier A,"₹ 1,01,728",Sufficient Stock,Fast Moving,0.20%,39.42%,A
+P0068,Brush,Home Care,Chennai,169,₹ 597,₹ 810.19,6,14,Supplier D,"₹ 1,00,893",Sufficient Stock,Slow Moving,0.20%,39.62%,A
+P0163,Shirt,Clothing,Madurai,216,₹ 467,₹ 595.08,27,22,Supplier A,"₹ 1,00,872",Sufficient Stock,Slow Moving,0.20%,39.82%,A
+P0865,Soap,Home Care,Coimbatore,237,₹ 422,₹ 479.43,65,34,Supplier B,"₹ 1,00,014",Sufficient Stock,Medium Moving,0.20%,40.02%,A
+P0816,Rice,Grocery,Chennai,193,₹ 515,₹ 606.95,110,11,Supplier A,"₹ 99,395",Sufficient Stock,Fast Moving,0.20%,40.22%,A
+P0678,Face Wash,Personal Care,Chennai,200,₹ 493,₹ 706.98,105,19,Supplier C,"₹ 98,600",Sufficient Stock,Fast Moving,0.20%,40.42%,A
+P0352,Keyboard,Electronics,Madurai,165,₹ 597,₹ 788.85,21,29,Supplier C,"₹ 98,505",Sufficient Stock,Slow Moving,0.20%,40.62%,A
+P0873,Rice,Grocery,Chennai,165,₹ 591,₹ 880.38,58,16,Supplier C,"₹ 97,515",Sufficient Stock,Medium Moving,0.19%,40.81%,A
+P0944,Mop,Home Care,Madurai,187,₹ 521,₹ 603.18,106,14,Supplier D,"₹ 97,427",Sufficient Stock,Fast Moving,0.19%,41.01%,A
+P0529,Lotion,Personal Care,Coimbatore,163,₹ 597,₹ 882.90,4,16,Supplier D,"₹ 97,311",Sufficient Stock,Slow Moving,0.19%,41.20%,A
+P0762,Mouse,Electronics,Madurai,188,₹ 515,₹ 643.86,105,17,Supplier A,"₹ 96,820",Sufficient Stock,Fast Moving,0.19%,41.39%,A
+P0396,Flour,Grocery,Coimbatore,245,₹ 393,₹ 543.05,18,31,Supplier D,"₹ 96,285",Sufficient Stock,Slow Moving,0.19%,41.59%,A
+P0102,Shirt,Clothing,Chennai,221,₹ 433,₹ 590.21,131,27,Supplier D,"₹ 95,693",Sufficient Stock,Fast Moving,0.19%,41.78%,A
+P0469,Toothpaste,Personal Care,Trichy,164,₹ 583,₹ 831.85,96,12,Supplier D,"₹ 95,612",Sufficient Stock,Medium Moving,0.19%,41.97%,A
+P0268,Mouse,Electronics,Madurai,112,₹ 853,"₹ 1,195.70",59,34,Supplier A,"₹ 95,536",Sufficient Stock,Medium Moving,0.19%,42.16%,A
+P0310,Detergent,Home Care,Chennai,204,₹ 468,₹ 668.11,74,35,Supplier D,"₹ 95,472",Sufficient Stock,Medium Moving,0.19%,42.35%,A
+P0417,Keyboard,Electronics,Madurai,206,₹ 463,₹ 517.20,49,12,Supplier D,"₹ 95,378",Sufficient Stock,Slow Moving,0.19%,42.54%,A
+P0974,Coffee,Grocery,Trichy,239,₹ 399,₹ 440.39,49,33,Supplier A,"₹ 95,361",Sufficient Stock,Slow Moving,0.19%,42.73%,A
+P0107,Face Wash,Personal Care,Trichy,213,₹ 445,₹ 532.88,123,27,Supplier B,"₹ 94,785",Sufficient Stock,Fast Moving,0.19%,42.92%,A
+P0992,Socks,Clothing,Madurai,185,₹ 512,₹ 613.00,113,35,Supplier A,"₹ 94,720",Sufficient Stock,Fast Moving,0.19%,43.11%,A
+P0665,Earphones,Electronics,Madurai,158,₹ 599,₹ 670.62,142,14,Supplier A,"₹ 94,642",Sufficient Stock,Fast Moving,0.19%,43.30%,A
+P0642,Tea,Grocery,Coimbatore,227,₹ 416,₹ 495.14,7,20,Supplier D,"₹ 94,432",Sufficient Stock,Slow Moving,0.19%,43.49%,A
+P0574,Socks,Clothing,Chennai,217,₹ 434,₹ 505.52,18,17,Supplier C,"₹ 94,178",Sufficient Stock,Slow Moving,0.19%,43.68%,A
+P0842,Mouse,Electronics,Trichy,83,"₹ 1,132","₹ 1,543.04",9,23,Supplier D,"₹ 93,956",Sufficient Stock,Slow Moving,0.19%,43.86%,A
+P0655,USB Cable,Electronics,Coimbatore,101,₹ 930,"₹ 1,194.62",77,23,Supplier C,"₹ 93,930",Sufficient Stock,Medium Moving,0.19%,44.05%,A
+P0227,Brush,Home Care,Coimbatore,195,₹ 481,₹ 687.89,140,29,Supplier A,"₹ 93,795",Sufficient Stock,Fast Moving,0.19%,44.24%,A
+P0770,Rice,Grocery,Chennai,187,₹ 501,₹ 636.41,129,22,Supplier D,"₹ 93,687",Sufficient Stock,Fast Moving,0.19%,44.43%,A
+P0706,Comb,Personal Care,Coimbatore,216,₹ 433,₹ 487.11,32,27,Supplier A,"₹ 93,528",Sufficient Stock,Slow Moving,0.19%,44.61%,A
+P0739,Mop,Home Care,Madurai,216,₹ 433,₹ 476.87,17,32,Supplier D,"₹ 93,528",Sufficient Stock,Slow Moving,0.19%,44.80%,A
+P0247,Charger,Electronics,Trichy,239,₹ 390,₹ 551.92,9,15,Supplier C,"₹ 93,210",Sufficient Stock,Slow Moving,0.19%,44.99%,A
+P0484,Face Wash,Personal Care,Chennai,206,₹ 452,₹ 501.77,3,14,Supplier A,"₹ 93,112",Sufficient Stock,Slow Moving,0.19%,45.17%,A
+P0602,Shirt,Clothing,Coimbatore,180,₹ 516,₹ 679.62,112,25,Supplier B,"₹ 92,880",Sufficient Stock,Fast Moving,0.19%,45.36%,A
+P0480,Socks,Clothing,Trichy,248,₹ 371,₹ 527.53,75,14,Supplier D,"₹ 92,008",Sufficient Stock,Medium Moving,0.18%,45.54%,A
+P0628,Brush,Home Care,Madurai,198,₹ 464,₹ 599.66,33,16,Supplier D,"₹ 91,872",Sufficient Stock,Slow Moving,0.18%,45.72%,A
+P0986,Comb,Personal Care,Trichy,195,₹ 469,₹ 624.51,24,12,Supplier A,"₹ 91,455",Sufficient Stock,Slow Moving,0.18%,45.91%,A
+P0064,Mouse,Electronics,Trichy,104,₹ 879,"₹ 1,113.09",84,16,Supplier D,"₹ 91,416",Sufficient Stock,Medium Moving,0.18%,46.09%,A
+P0112,Tea,Grocery,Trichy,180,₹ 504,₹ 753.66,97,35,Supplier B,"₹ 90,720",Sufficient Stock,Medium Moving,0.18%,46.27%,A
+P0813,Mouse,Electronics,Coimbatore,89,"₹ 1,012","₹ 1,169.47",79,24,Supplier C,"₹ 90,068",Sufficient Stock,Medium Moving,0.18%,46.45%,A
+P0776,Flour,Grocery,Chennai,227,₹ 392,₹ 491.25,13,24,Supplier A,"₹ 88,984",Sufficient Stock,Slow Moving,0.18%,46.63%,A
+P0535,Lotion,Personal Care,Trichy,223,₹ 399,₹ 475.53,11,35,Supplier D,"₹ 88,977",Sufficient Stock,Slow Moving,0.18%,46.81%,A
+P0314,Lotion,Personal Care,Chennai,247,₹ 359,₹ 396.41,110,18,Supplier B,"₹ 88,673",Sufficient Stock,Fast Moving,0.18%,46.98%,A
+P0172,Shirt,Clothing,Chennai,165,₹ 536,₹ 642.72,44,24,Supplier D,"₹ 88,440",Sufficient Stock,Slow Moving,0.18%,47.16%,A
+P0433,Socks,Clothing,Trichy,218,₹ 405,₹ 486.32,89,24,Supplier C,"₹ 88,290",Sufficient Stock,Medium Moving,0.18%,47.34%,A
+P0862,Lotion,Personal Care,Coimbatore,174,₹ 506,₹ 734.60,63,14,Supplier C,"₹ 88,044",Sufficient Stock,Medium Moving,0.18%,47.51%,A
+P0096,Soap,Home Care,Trichy,176,₹ 499,₹ 737.06,77,26,Supplier D,"₹ 87,824",Sufficient Stock,Medium Moving,0.18%,47.69%,A
+P0601,Face Wash,Personal Care,Chennai,187,₹ 469,₹ 645.20,49,21,Supplier B,"₹ 87,703",Sufficient Stock,Slow Moving,0.18%,47.86%,A
+P0315,Comb,Personal Care,Madurai,148,₹ 591,₹ 755.48,147,22,Supplier D,"₹ 87,468",Sufficient Stock,Fast Moving,0.17%,48.04%,A
+P0047,Keyboard,Electronics,Madurai,89,₹ 972,"₹ 1,155.87",78,31,Supplier B,"₹ 86,508",Sufficient Stock,Medium Moving,0.17%,48.21%,A
+P0130,T-Shirt,Clothing,Chennai,210,₹ 410,₹ 561.67,95,25,Supplier A,"₹ 86,100",Sufficient Stock,Medium Moving,0.17%,48.38%,A
+P0973,Tea,Grocery,Trichy,211,₹ 405,₹ 474.20,91,34,Supplier A,"₹ 85,455",Sufficient Stock,Medium Moving,0.17%,48.55%,A
+P0450,Detergent,Home Care,Coimbatore,230,₹ 370,₹ 518.02,125,15,Supplier D,"₹ 85,100",Sufficient Stock,Fast Moving,0.17%,48.72%,A
+P0149,Shampoo,Personal Care,Chennai,143,₹ 595,₹ 752.27,84,31,Supplier D,"₹ 85,085",Sufficient Stock,Medium Moving,0.17%,48.89%,A
+P0265,Tea,Grocery,Trichy,172,₹ 494,₹ 648.51,139,17,Supplier B,"₹ 84,968",Sufficient Stock,Fast Moving,0.17%,49.06%,A
+P0580,Rice,Grocery,Trichy,220,₹ 385,₹ 495.45,83,27,Supplier C,"₹ 84,700",Sufficient Stock,Medium Moving,0.17%,49.23%,A
+P0060,Detergent,Home Care,Coimbatore,170,₹ 495,₹ 732.61,135,24,Supplier D,"₹ 84,150",Sufficient Stock,Fast Moving,0.17%,49.40%,A
+P0327,Detergent,Home Care,Madurai,162,₹ 518,₹ 684.78,137,25,Supplier C,"₹ 83,916",Sufficient Stock,Fast Moving,0.17%,49.57%,A
+P0341,Coffee,Grocery,Trichy,217,₹ 386,₹ 458.23,16,23,Supplier B,"₹ 83,762",Sufficient Stock,Slow Moving,0.17%,49.73%,A
+P0798,T-Shirt,Clothing,Chennai,250,₹ 335,₹ 397.40,114,24,Supplier D,"₹ 83,750",Sufficient Stock,Fast Moving,0.17%,49.90%,A
+P0421,Jacket,Clothing,Coimbatore,224,₹ 372,₹ 466.20,105,25,Supplier D,"₹ 83,328",Sufficient Stock,Fast Moving,0.17%,50.07%,A
+P0131,Comb,Personal Care,Chennai,234,₹ 355,₹ 480.73,56,24,Supplier C,"₹ 83,070",Sufficient Stock,Medium Moving,0.17%,50.23%,A
+P0755,Toothpaste,Personal Care,Coimbatore,156,₹ 531,₹ 657.98,22,10,Supplier B,"₹ 82,836",Sufficient Stock,Slow Moving,0.17%,50.40%,A
+P0418,Keyboard,Electronics,Chennai,66,"₹ 1,248","₹ 1,416.24",81,27,Supplier D,"₹ 82,368",Sufficient Stock,Medium Moving,0.16%,50.56%,A
+P0388,Shampoo,Personal Care,Trichy,200,₹ 411,₹ 541.62,91,25,Supplier C,"₹ 82,200",Sufficient Stock,Medium Moving,0.16%,50.73%,A
+P0963,Mouse,Electronics,Chennai,141,₹ 581,₹ 696.34,150,27,Supplier B,"₹ 81,921",Sufficient Stock,Fast Moving,0.16%,50.89%,A
+P0932,Soap,Home Care,Madurai,194,₹ 422,₹ 616.54,9,11,Supplier C,"₹ 81,868",Sufficient Stock,Slow Moving,0.16%,51.06%,A
+P0936,Earphones,Electronics,Chennai,72,"₹ 1,137","₹ 1,483.41",54,19,Supplier C,"₹ 81,864",Sufficient Stock,Medium Moving,0.16%,51.22%,A
+P0941,Tea,Grocery,Coimbatore,149,₹ 548,₹ 702.38,49,14,Supplier D,"₹ 81,652",Sufficient Stock,Slow Moving,0.16%,51.38%,A
+P0781,Brush,Home Care,Madurai,204,₹ 396,₹ 576.88,16,24,Supplier A,"₹ 80,784",Sufficient Stock,Slow Moving,0.16%,51.54%,A
+P0056,Mouse,Electronics,Chennai,131,₹ 611,₹ 872.12,85,34,Supplier B,"₹ 80,041",Sufficient Stock,Medium Moving,0.16%,51.70%,A
+P0156,Tea,Grocery,Trichy,169,₹ 473,₹ 635.16,108,23,Supplier C,"₹ 79,937",Sufficient Stock,Fast Moving,0.16%,51.86%,A
+P0654,Comb,Personal Care,Trichy,188,₹ 425,₹ 555.24,10,30,Supplier A,"₹ 79,900",Sufficient Stock,Slow Moving,0.16%,52.02%,A
+P0143,Mop,Home Care,Trichy,175,₹ 456,₹ 631.54,27,24,Supplier A,"₹ 79,800",Sufficient Stock,Slow Moving,0.16%,52.18%,A
+P0811,Face Wash,Personal Care,Trichy,199,₹ 401,₹ 495.69,124,15,Supplier A,"₹ 79,799",Sufficient Stock,Fast Moving,0.16%,52.34%,A
+P0838,Cleaner,Home Care,Coimbatore,151,₹ 526,₹ 739.87,96,19,Supplier C,"₹ 79,426",Sufficient Stock,Medium Moving,0.16%,52.50%,A
+P0228,Mouse,Electronics,Coimbatore,95,₹ 836,"₹ 1,172.06",86,16,Supplier D,"₹ 79,420",Sufficient Stock,Medium Moving,0.16%,52.66%,A
+P0800,Keyboard,Electronics,Coimbatore,121,₹ 651,₹ 733.32,134,28,Supplier D,"₹ 78,771",Sufficient Stock,Fast Moving,0.16%,52.82%,A
+P0008,Cleaner,Home Care,Madurai,162,₹ 484,₹ 604.07,93,16,Supplier C,"₹ 78,408",Sufficient Stock,Medium Moving,0.16%,52.97%,A
+P0985,Detergent,Home Care,Coimbatore,213,₹ 368,₹ 481.30,13,17,Supplier A,"₹ 78,384",Sufficient Stock,Slow Moving,0.16%,53.13%,A
+P0792,Socks,Clothing,Madurai,248,₹ 316,₹ 448.67,146,33,Supplier D,"₹ 78,368",Sufficient Stock,Fast Moving,0.16%,53.29%,A
+P0582,Comb,Personal Care,Trichy,232,₹ 337,₹ 443.45,88,35,Supplier A,"₹ 78,184",Sufficient Stock,Medium Moving,0.16%,53.44%,A
+P0378,Charger,Electronics,Chennai,118,₹ 661,₹ 751.01,67,35,Supplier C,"₹ 77,998",Sufficient Stock,Medium Moving,0.16%,53.60%,A
+P0705,Jacket,Clothing,Coimbatore,235,₹ 331,₹ 495.21,111,28,Supplier A,"₹ 77,785",Sufficient Stock,Fast Moving,0.16%,53.75%,A
+P0306,Coffee,Grocery,Coimbatore,215,₹ 360,₹ 459.39,97,23,Supplier B,"₹ 77,400",Sufficient Stock,Medium Moving,0.15%,53.91%,A
+P0987,Coffee,Grocery,Madurai,227,₹ 340,₹ 382.43,16,35,Supplier D,"₹ 77,180",Sufficient Stock,Slow Moving,0.15%,54.06%,A
+P0619,Jacket,Clothing,Madurai,142,₹ 543,₹ 617.78,146,24,Supplier C,"₹ 77,106",Sufficient Stock,Fast Moving,0.15%,54.22%,A
+P0241,Shirt,Clothing,Coimbatore,244,₹ 314,₹ 461.46,20,30,Supplier C,"₹ 76,616",Sufficient Stock,Slow Moving,0.15%,54.37%,A
+P0905,Lotion,Personal Care,Coimbatore,159,₹ 480,₹ 713.61,67,35,Supplier B,"₹ 76,320",Sufficient Stock,Medium Moving,0.15%,54.52%,A
+P0653,Brush,Home Care,Chennai,134,₹ 569,₹ 728.69,9,11,Supplier B,"₹ 76,246",Sufficient Stock,Slow Moving,0.15%,54.67%,A
+P0848,Detergent,Home Care,Coimbatore,203,₹ 375,₹ 488.20,19,19,Supplier D,"₹ 76,125",Sufficient Stock,Slow Moving,0.15%,54.83%,A
+P0312,Coffee,Grocery,Trichy,149,₹ 510,₹ 671.90,102,35,Supplier C,"₹ 75,990",Sufficient Stock,Fast Moving,0.15%,54.98%,A
+P0968,Shirt,Clothing,Madurai,178,₹ 424,₹ 589.37,31,18,Supplier D,"₹ 75,472",Sufficient Stock,Slow Moving,0.15%,55.13%,A
+P0446,Sugar,Grocery,Trichy,162,₹ 464,₹ 590.03,109,25,Supplier D,"₹ 75,168",Sufficient Stock,Fast Moving,0.15%,55.28%,A
+P0843,Shirt,Clothing,Coimbatore,150,₹ 500,₹ 625.55,5,22,Supplier C,"₹ 75,000",Sufficient Stock,Slow Moving,0.15%,55.43%,A
+P0693,Comb,Personal Care,Coimbatore,157,₹ 476,₹ 586.88,91,16,Supplier A,"₹ 74,732",Sufficient Stock,Medium Moving,0.15%,55.58%,A
+P0829,Charger,Electronics,Coimbatore,71,"₹ 1,052","₹ 1,475.45",148,35,Supplier D,"₹ 74,692",Sufficient Stock,Fast Moving,0.15%,55.73%,A
+P0342,Cleaner,Home Care,Coimbatore,212,₹ 350,₹ 461.62,72,14,Supplier D,"₹ 74,200",Sufficient Stock,Medium Moving,0.15%,55.88%,A
+P0134,Toothpaste,Personal Care,Trichy,167,₹ 444,₹ 597.74,25,18,Supplier A,"₹ 74,148",Sufficient Stock,Slow Moving,0.15%,56.02%,A
+P0556,Shirt,Clothing,Chennai,172,₹ 428,₹ 565.74,87,15,Supplier D,"₹ 73,616",Sufficient Stock,Medium Moving,0.15%,56.17%,A
+P0021,Earphones,Electronics,Trichy,51,"₹ 1,442","₹ 2,160.20",79,30,Supplier C,"₹ 73,542",Sufficient Stock,Medium Moving,0.15%,56.32%,A
+P0553,Mop,Home Care,Coimbatore,123,₹ 596,₹ 884.76,62,24,Supplier D,"₹ 73,308",Sufficient Stock,Medium Moving,0.15%,56.46%,A
+P0201,T-Shirt,Clothing,Madurai,154,₹ 476,₹ 654.93,109,21,Supplier D,"₹ 73,304",Sufficient Stock,Fast Moving,0.15%,56.61%,A
+P0658,Sugar,Grocery,Trichy,151,₹ 484,₹ 549.86,51,20,Supplier B,"₹ 73,084",Sufficient Stock,Medium Moving,0.15%,56.76%,A
+P0077,Charger,Electronics,Coimbatore,187,₹ 390,₹ 525.08,133,27,Supplier D,"₹ 72,930",Sufficient Stock,Fast Moving,0.15%,56.90%,A
+P0233,Lotion,Personal Care,Madurai,247,₹ 291,₹ 404.07,148,28,Supplier D,"₹ 71,877",Sufficient Stock,Fast Moving,0.14%,57.05%,A
+P0857,Jacket,Clothing,Trichy,221,₹ 325,₹ 474.08,16,31,Supplier A,"₹ 71,825",Sufficient Stock,Slow Moving,0.14%,57.19%,A
+P0801,Rice,Grocery,Trichy,163,₹ 439,₹ 513.61,69,24,Supplier B,"₹ 71,557",Sufficient Stock,Medium Moving,0.14%,57.33%,A
+P0778,USB Cable,Electronics,Trichy,138,₹ 518,₹ 722.59,29,34,Supplier B,"₹ 71,484",Sufficient Stock,Slow Moving,0.14%,57.47%,A
+P0085,Keyboard,Electronics,Coimbatore,70,"₹ 1,021","₹ 1,523.54",150,16,Supplier C,"₹ 71,470",Sufficient Stock,Fast Moving,0.14%,57.62%,A
+P0337,Jacket,Clothing,Chennai,243,₹ 293,₹ 338.19,131,34,Supplier D,"₹ 71,199",Sufficient Stock,Fast Moving,0.14%,57.76%,A
+P0725,Toothpaste,Personal Care,Trichy,174,₹ 408,₹ 491.66,99,26,Supplier D,"₹ 70,992",Sufficient Stock,Medium Moving,0.14%,57.90%,A
+P0638,Rice,Grocery,Madurai,222,₹ 319,₹ 475.92,98,26,Supplier A,"₹ 70,818",Sufficient Stock,Medium Moving,0.14%,58.04%,A
+P0260,Lotion,Personal Care,Trichy,144,₹ 487,₹ 666.76,14,19,Supplier A,"₹ 70,128",Sufficient Stock,Slow Moving,0.14%,58.18%,A
+P0481,Comb,Personal Care,Coimbatore,215,₹ 326,₹ 451.43,140,27,Supplier B,"₹ 70,090",Sufficient Stock,Fast Moving,0.14%,58.32%,A
+P0017,Shampoo,Personal Care,Madurai,215,₹ 325,₹ 377.37,129,34,Supplier B,"₹ 69,875",Sufficient Stock,Fast Moving,0.14%,58.46%,A
+P0734,Shirt,Clothing,Madurai,244,₹ 284,₹ 362.45,67,25,Supplier B,"₹ 69,296",Sufficient Stock,Medium Moving,0.14%,58.60%,A
+P0444,USB Cable,Electronics,Trichy,46,"₹ 1,495","₹ 1,843.41",20,15,Supplier C,"₹ 68,770",Sufficient Stock,Slow Moving,0.14%,58.74%,A
+P0425,T-Shirt,Clothing,Madurai,154,₹ 446,₹ 569.40,22,23,Supplier D,"₹ 68,684",Sufficient Stock,Slow Moving,0.14%,58.88%,A
+P0509,Mouse,Electronics,Chennai,171,₹ 401,₹ 577.66,145,27,Supplier D,"₹ 68,571",Sufficient Stock,Fast Moving,0.14%,59.01%,A
+P0908,Jacket,Clothing,Coimbatore,176,₹ 389,₹ 441.54,101,14,Supplier A,"₹ 68,464",Sufficient Stock,Fast Moving,0.14%,59.15%,A
+P0926,Socks,Clothing,Madurai,127,₹ 538,₹ 731.05,25,20,Supplier B,"₹ 68,326",Sufficient Stock,Slow Moving,0.14%,59.29%,A
+P0249,Earphones,Electronics,Chennai,69,₹ 988,"₹ 1,217.49",49,33,Supplier D,"₹ 68,172",Sufficient Stock,Slow Moving,0.14%,59.42%,A
+P0584,T-Shirt,Clothing,Trichy,136,₹ 500,₹ 739.39,2,25,Supplier C,"₹ 68,000",Sufficient Stock,Slow Moving,0.14%,59.56%,A
+P0180,Earphones,Electronics,Chennai,184,₹ 369,₹ 466.54,112,31,Supplier B,"₹ 67,896",Sufficient Stock,Fast Moving,0.14%,59.69%,A
+P0423,Coffee,Grocery,Chennai,229,₹ 295,₹ 364.37,95,35,Supplier C,"₹ 67,555",Sufficient Stock,Medium Moving,0.13%,59.83%,A
+P0048,Cleaner,Home Care,Coimbatore,221,₹ 305,₹ 378.34,17,26,Supplier D,"₹ 67,405",Sufficient Stock,Slow Moving,0.13%,59.96%,A
+P0977,Tea,Grocery,Madurai,126,₹ 532,₹ 725.61,43,28,Supplier B,"₹ 67,032",Sufficient Stock,Slow Moving,0.13%,60.10%,A
+P0411,Soap,Home Care,Trichy,200,₹ 335,₹ 434.04,101,31,Supplier C,"₹ 67,000",Sufficient Stock,Fast Moving,0.13%,60.23%,A
+P0383,Flour,Grocery,Chennai,234,₹ 285,₹ 427.18,19,16,Supplier D,"₹ 66,690",Sufficient Stock,Slow Moving,0.13%,60.36%,A
+P0780,Socks,Clothing,Chennai,128,₹ 517,₹ 665.93,134,27,Supplier C,"₹ 66,176",Sufficient Stock,Fast Moving,0.13%,60.50%,A
+P0831,Tea,Grocery,Madurai,127,₹ 521,₹ 579.29,59,33,Supplier A,"₹ 66,167",Sufficient Stock,Medium Moving,0.13%,60.63%,A
+P0680,Sugar,Grocery,Coimbatore,215,₹ 307,₹ 458.49,7,30,Supplier B,"₹ 66,005",Sufficient Stock,Slow Moving,0.13%,60.76%,A
+P0719,Shampoo,Personal Care,Coimbatore,207,₹ 318,₹ 411.46,6,14,Supplier A,"₹ 65,826",Sufficient Stock,Slow Moving,0.13%,60.89%,A
+P0298,Flour,Grocery,Chennai,204,₹ 322,₹ 364.77,63,14,Supplier D,"₹ 65,688",Sufficient Stock,Medium Moving,0.13%,61.02%,A
+P0474,Mouse,Electronics,Coimbatore,90,₹ 729,"₹ 1,006.63",74,11,Supplier B,"₹ 65,610",Sufficient Stock,Medium Moving,0.13%,61.15%,A
+P0042,Brush,Home Care,Chennai,143,₹ 457,₹ 516.45,2,32,Supplier B,"₹ 65,351",Sufficient Stock,Slow Moving,0.13%,61.28%,A
+P0785,Face Wash,Personal Care,Coimbatore,148,₹ 441,₹ 570.86,87,31,Supplier D,"₹ 65,268",Sufficient Stock,Medium Moving,0.13%,61.42%,A
+P0549,Socks,Clothing,Chennai,150,₹ 435,₹ 606.73,51,12,Supplier A,"₹ 65,250",Sufficient Stock,Medium Moving,0.13%,61.55%,A
+P0633,Rice,Grocery,Coimbatore,242,₹ 268,₹ 296.27,37,32,Supplier A,"₹ 64,856",Sufficient Stock,Slow Moving,0.13%,61.68%,A
+P0943,Jacket,Clothing,Trichy,150,₹ 432,₹ 625.88,143,28,Supplier D,"₹ 64,800",Sufficient Stock,Fast Moving,0.13%,61.80%,A
+P0852,Keyboard,Electronics,Trichy,191,₹ 338,₹ 427.27,76,12,Supplier B,"₹ 64,558",Sufficient Stock,Medium Moving,0.13%,61.93%,A
+P0573,Soap,Home Care,Trichy,157,₹ 410,₹ 554.60,73,14,Supplier B,"₹ 64,370",Sufficient Stock,Medium Moving,0.13%,62.06%,A
+P0563,Soap,Home Care,Chennai,117,₹ 550,₹ 607.60,80,16,Supplier D,"₹ 64,350",Sufficient Stock,Medium Moving,0.13%,62.19%,A
+P0461,Keyboard,Electronics,Coimbatore,91,₹ 703,"₹ 1,020.33",112,12,Supplier C,"₹ 63,973",Sufficient Stock,Fast Moving,0.13%,62.32%,A
+P0434,Comb,Personal Care,Chennai,149,₹ 426,₹ 555.76,26,31,Supplier C,"₹ 63,474",Sufficient Stock,Slow Moving,0.13%,62.45%,A
+P0127,Comb,Personal Care,Coimbatore,212,₹ 299,₹ 438.22,42,25,Supplier C,"₹ 63,388",Sufficient Stock,Slow Moving,0.13%,62.57%,A
+P0483,Comb,Personal Care,Coimbatore,181,₹ 350,₹ 463.72,29,28,Supplier D,"₹ 63,350",Sufficient Stock,Slow Moving,0.13%,62.70%,A
+P0324,Lotion,Personal Care,Coimbatore,150,₹ 421,₹ 522.37,29,24,Supplier B,"₹ 63,150",Sufficient Stock,Slow Moving,0.13%,62.82%,A
+P0712,Toothpaste,Personal Care,Trichy,130,₹ 485,₹ 608.13,108,17,Supplier B,"₹ 63,050",Sufficient Stock,Fast Moving,0.13%,62.95%,A
+P0359,Face Wash,Personal Care,Coimbatore,150,₹ 420,₹ 579.38,16,33,Supplier B,"₹ 63,000",Sufficient Stock,Slow Moving,0.13%,63.08%,A
+P0299,Charger,Electronics,Chennai,92,₹ 678,₹ 747.21,27,19,Supplier D,"₹ 62,376",Sufficient Stock,Slow Moving,0.12%,63.20%,A
+P0827,Coffee,Grocery,Chennai,133,₹ 468,₹ 541.64,21,22,Supplier A,"₹ 62,244",Sufficient Stock,Slow Moving,0.12%,63.33%,A
+P0621,Flour,Grocery,Chennai,145,₹ 429,₹ 596.07,55,35,Supplier D,"₹ 62,205",Sufficient Stock,Medium Moving,0.12%,63.45%,A
+P0255,Tea,Grocery,Madurai,157,₹ 396,₹ 587.25,56,25,Supplier B,"₹ 62,172",Sufficient Stock,Medium Moving,0.12%,63.57%,A
+P0124,Lotion,Personal Care,Coimbatore,198,₹ 313,₹ 371.72,58,16,Supplier C,"₹ 61,974",Sufficient Stock,Medium Moving,0.12%,63.70%,A
+P0003,Toothpaste,Personal Care,Trichy,107,₹ 578,₹ 772.04,56,35,Supplier A,"₹ 61,846",Sufficient Stock,Medium Moving,0.12%,63.82%,A
+P0232,Tea,Grocery,Trichy,172,₹ 359,₹ 478.72,28,35,Supplier A,"₹ 61,748",Sufficient Stock,Slow Moving,0.12%,63.94%,A
+P0109,Jacket,Clothing,Coimbatore,210,₹ 293,₹ 407.39,0,28,Supplier D,"₹ 61,530",Sufficient Stock,Slow Moving,0.12%,64.07%,A
+P0641,T-Shirt,Clothing,Madurai,160,₹ 383,₹ 573.89,77,26,Supplier C,"₹ 61,280",Sufficient Stock,Medium Moving,0.12%,64.19%,A
+P0283,Socks,Clothing,Coimbatore,117,₹ 522,₹ 609.54,43,33,Supplier D,"₹ 61,074",Sufficient Stock,Slow Moving,0.12%,64.31%,A
+P0746,Toothpaste,Personal Care,Chennai,236,₹ 258,₹ 359.70,18,25,Supplier A,"₹ 60,888",Sufficient Stock,Slow Moving,0.12%,64.43%,A
+P0891,Coffee,Grocery,Coimbatore,151,₹ 402,₹ 466.93,27,12,Supplier D,"₹ 60,702",Sufficient Stock,Slow Moving,0.12%,64.55%,A
+P0414,Tea,Grocery,Madurai,105,₹ 574,₹ 758.51,150,22,Supplier D,"₹ 60,270",Sufficient Stock,Fast Moving,0.12%,64.68%,A
+P0519,Earphones,Electronics,Madurai,42,"₹ 1,431","₹ 1,829.52",131,15,Supplier B,"₹ 60,102",Sufficient Stock,Fast Moving,0.12%,64.80%,A
+P0802,Keyboard,Electronics,Trichy,74,₹ 811,₹ 905.80,141,19,Supplier C,"₹ 60,014",Sufficient Stock,Fast Moving,0.12%,64.92%,A
+P0537,Jacket,Clothing,Madurai,104,₹ 576,₹ 634.86,65,33,Supplier A,"₹ 59,904",Sufficient Stock,Medium Moving,0.12%,65.03%,A
+P0845,Earphones,Electronics,Madurai,93,₹ 643,₹ 835.12,111,35,Supplier A,"₹ 59,799",Sufficient Stock,Fast Moving,0.12%,65.15%,A
+P0181,Brush,Home Care,Madurai,192,₹ 311,₹ 408.53,114,19,Supplier D,"₹ 59,712",Sufficient Stock,Fast Moving,0.12%,65.27%,A
+P0142,Brush,Home Care,Coimbatore,242,₹ 246,₹ 315.67,11,10,Supplier A,"₹ 59,532",Sufficient Stock,Slow Moving,0.12%,65.39%,A
+P0527,Earphones,Electronics,Chennai,165,₹ 360,₹ 431.09,105,14,Supplier B,"₹ 59,400",Sufficient Stock,Fast Moving,0.12%,65.51%,A
+P0812,Keyboard,Electronics,Chennai,56,"₹ 1,060","₹ 1,342.95",48,12,Supplier A,"₹ 59,360",Sufficient Stock,Slow Moving,0.12%,65.63%,A
+P0825,Socks,Clothing,Madurai,175,₹ 339,₹ 448.01,113,19,Supplier D,"₹ 59,325",Sufficient Stock,Fast Moving,0.12%,65.75%,A
+P0043,Shampoo,Personal Care,Madurai,149,₹ 398,₹ 506.22,141,11,Supplier C,"₹ 59,302",Sufficient Stock,Fast Moving,0.12%,65.87%,A
+P0070,Socks,Clothing,Trichy,213,₹ 278,₹ 307.96,20,27,Supplier A,"₹ 59,214",Sufficient Stock,Slow Moving,0.12%,65.98%,A
+P0523,Mop,Home Care,Coimbatore,150,₹ 394,₹ 492.71,19,17,Supplier D,"₹ 59,100",Sufficient Stock,Slow Moving,0.12%,66.10%,A
+P0594,Charger,Electronics,Madurai,63,₹ 937,"₹ 1,203.42",8,34,Supplier A,"₹ 59,031",Sufficient Stock,Slow Moving,0.12%,66.22%,A
+P0498,Comb,Personal Care,Coimbatore,124,₹ 476,₹ 694.63,11,16,Supplier C,"₹ 59,024",Sufficient Stock,Slow Moving,0.12%,66.34%,A
+P0094,Sugar,Grocery,Madurai,201,₹ 290,₹ 368.32,150,27,Supplier B,"₹ 58,290",Sufficient Stock,Fast Moving,0.12%,66.46%,A
+P0115,Cleaner,Home Care,Chennai,159,₹ 366,₹ 527.30,101,31,Supplier D,"₹ 58,194",Sufficient Stock,Fast Moving,0.12%,66.57%,A
+P0045,Toothpaste,Personal Care,Madurai,221,₹ 262,₹ 380.57,41,10,Supplier B,"₹ 57,902",Sufficient Stock,Slow Moving,0.12%,66.69%,A
+P0805,Soap,Home Care,Trichy,148,₹ 390,₹ 564.46,123,30,Supplier D,"₹ 57,720",Sufficient Stock,Fast Moving,0.12%,66.80%,A
+P0027,Keyboard,Electronics,Madurai,137,₹ 419,₹ 531.61,114,18,Supplier D,"₹ 57,403",Sufficient Stock,Fast Moving,0.11%,66.92%,A
+P0591,Mouse,Electronics,Trichy,55,"₹ 1,040","₹ 1,273.62",87,35,Supplier D,"₹ 57,200",Sufficient Stock,Medium Moving,0.11%,67.03%,A
+P0759,Cleaner,Home Care,Chennai,157,₹ 362,₹ 413.32,116,11,Supplier B,"₹ 56,834",Sufficient Stock,Fast Moving,0.11%,67.14%,A
+P0184,Coffee,Grocery,Chennai,141,₹ 400,₹ 485.61,26,34,Supplier B,"₹ 56,400",Sufficient Stock,Slow Moving,0.11%,67.26%,A
+P0485,Sugar,Grocery,Coimbatore,192,₹ 293,₹ 402.39,41,14,Supplier A,"₹ 56,256",Sufficient Stock,Slow Moving,0.11%,67.37%,A
+P0984,Rice,Grocery,Coimbatore,110,₹ 511,₹ 733.90,6,17,Supplier A,"₹ 56,210",Sufficient Stock,Slow Moving,0.11%,67.48%,A
+P0751,Detergent,Home Care,Trichy,141,₹ 398,₹ 476.59,42,28,Supplier A,"₹ 56,118",Sufficient Stock,Slow Moving,0.11%,67.59%,A
+P0240,Shirt,Clothing,Coimbatore,97,₹ 576,₹ 853.54,101,35,Supplier B,"₹ 55,872",Sufficient Stock,Fast Moving,0.11%,67.71%,A
+P0946,Sugar,Grocery,Trichy,94,₹ 592,₹ 677.33,30,21,Supplier C,"₹ 55,648",Sufficient Stock,Slow Moving,0.11%,67.82%,A
+P0557,T-Shirt,Clothing,Coimbatore,228,₹ 243,₹ 285.07,146,33,Supplier B,"₹ 55,404",Sufficient Stock,Fast Moving,0.11%,67.93%,A
+P0151,Tea,Grocery,Coimbatore,94,₹ 589,₹ 783.16,29,35,Supplier D,"₹ 55,366",Sufficient Stock,Slow Moving,0.11%,68.04%,A
+P0887,Jeans,Clothing,Trichy,111,₹ 498,₹ 555.93,29,21,Supplier D,"₹ 55,278",Sufficient Stock,Slow Moving,0.11%,68.15%,A
+P0562,Flour,Grocery,Chennai,122,₹ 453,₹ 589.35,138,22,Supplier B,"₹ 55,266",Sufficient Stock,Fast Moving,0.11%,68.26%,A
+P0362,USB Cable,Electronics,Chennai,191,₹ 289,₹ 407.08,68,10,Supplier C,"₹ 55,199",Sufficient Stock,Medium Moving,0.11%,68.37%,A
+P0270,USB Cable,Electronics,Madurai,169,₹ 323,₹ 408.73,133,18,Supplier A,"₹ 54,587",Sufficient Stock,Fast Moving,0.11%,68.48%,A
+P0069,Mouse,Electronics,Madurai,97,₹ 562,₹ 720.42,83,20,Supplier D,"₹ 54,514",Sufficient Stock,Medium Moving,0.11%,68.59%,A
+P0081,Sugar,Grocery,Madurai,125,₹ 436,₹ 600.04,142,30,Supplier D,"₹ 54,500",Sufficient Stock,Fast Moving,0.11%,68.70%,A
+P0616,Mop,Home Care,Madurai,155,₹ 351,₹ 438.76,61,27,Supplier C,"₹ 54,405",Sufficient Stock,Medium Moving,0.11%,68.80%,A
+P0430,Jeans,Clothing,Coimbatore,191,₹ 284,₹ 315.52,23,11,Supplier B,"₹ 54,244",Sufficient Stock,Slow Moving,0.11%,68.91%,A
+P0510,Shampoo,Personal Care,Coimbatore,171,₹ 317,₹ 361.15,17,33,Supplier D,"₹ 54,207",Sufficient Stock,Slow Moving,0.11%,69.02%,A
+P0297,Detergent,Home Care,Trichy,141,₹ 384,₹ 450.93,96,28,Supplier D,"₹ 54,144",Sufficient Stock,Medium Moving,0.11%,69.13%,A
+P0830,Socks,Clothing,Coimbatore,124,₹ 434,₹ 502.98,130,24,Supplier A,"₹ 53,816",Sufficient Stock,Fast Moving,0.11%,69.24%,A
+P0340,Brush,Home Care,Trichy,177,₹ 304,₹ 449.95,94,20,Supplier A,"₹ 53,808",Sufficient Stock,Medium Moving,0.11%,69.34%,A
+P0135,Jeans,Clothing,Coimbatore,113,₹ 474,₹ 540.24,60,31,Supplier C,"₹ 53,562",Sufficient Stock,Medium Moving,0.11%,69.45%,A
+P0087,Charger,Electronics,Coimbatore,223,₹ 240,₹ 309.06,3,24,Supplier C,"₹ 53,520",Sufficient Stock,Slow Moving,0.11%,69.56%,A
+P0010,Shirt,Clothing,Coimbatore,210,₹ 254,₹ 320.16,8,12,Supplier B,"₹ 53,340",Sufficient Stock,Slow Moving,0.11%,69.67%,A
+P0890,Soap,Home Care,Chennai,196,₹ 272,₹ 395.75,127,10,Supplier C,"₹ 53,312",Sufficient Stock,Fast Moving,0.11%,69.77%,A
+P0101,Mop,Home Care,Chennai,169,₹ 315,₹ 403.81,102,20,Supplier C,"₹ 53,235",Sufficient Stock,Fast Moving,0.11%,69.88%,A
+P0492,Sugar,Grocery,Coimbatore,152,₹ 350,₹ 453.68,13,28,Supplier C,"₹ 53,200",Sufficient Stock,Slow Moving,0.11%,69.98%,A
+P0620,Keyboard,Electronics,Madurai,93,₹ 572,₹ 682.51,149,35,Supplier C,"₹ 53,196",Sufficient Stock,Fast Moving,0.11%,70.09%,A
+P0914,Coffee,Grocery,Trichy,124,₹ 429,₹ 511.70,131,11,Supplier A,"₹ 53,196",Sufficient Stock,Fast Moving,0.11%,70.20%,A
+P0146,Toothpaste,Personal Care,Trichy,115,₹ 460,₹ 568.36,58,24,Supplier D,"₹ 52,900",Sufficient Stock,Medium Moving,0.11%,70.30%,A
+P0940,T-Shirt,Clothing,Madurai,170,₹ 311,₹ 430.97,146,26,Supplier B,"₹ 52,870",Sufficient Stock,Fast Moving,0.11%,70.41%,A
+P0754,Keyboard,Electronics,Trichy,163,₹ 323,₹ 408.53,69,15,Supplier A,"₹ 52,649",Sufficient Stock,Medium Moving,0.11%,70.51%,A
+P0277,Sugar,Grocery,Trichy,246,₹ 214,₹ 313.68,30,32,Supplier B,"₹ 52,644",Sufficient Stock,Slow Moving,0.11%,70.62%,A
+P0126,Mouse,Electronics,Madurai,83,₹ 634,₹ 748.32,106,35,Supplier C,"₹ 52,622",Sufficient Stock,Fast Moving,0.11%,70.72%,A
+P0540,Face Wash,Personal Care,Madurai,174,₹ 302,₹ 382.12,101,35,Supplier D,"₹ 52,548",Sufficient Stock,Fast Moving,0.10%,70.83%,A
+P0326,USB Cable,Electronics,Trichy,36,"₹ 1,450","₹ 1,837.58",130,14,Supplier D,"₹ 52,200",Sufficient Stock,Fast Moving,0.10%,70.93%,A
+P0897,Shirt,Clothing,Trichy,131,₹ 396,₹ 506.16,51,22,Supplier D,"₹ 51,876",Sufficient Stock,Medium Moving,0.10%,71.04%,A
+P0853,Cleaner,Home Care,Coimbatore,165,₹ 313,₹ 430.29,41,17,Supplier D,"₹ 51,645",Sufficient Stock,Slow Moving,0.10%,71.14%,A
+P0159,USB Cable,Electronics,Chennai,83,₹ 622,₹ 807.95,30,23,Supplier B,"₹ 51,626",Sufficient Stock,Slow Moving,0.10%,71.24%,A
+P0823,Earphones,Electronics,Coimbatore,104,₹ 496,₹ 570.13,28,13,Supplier B,"₹ 51,584",Sufficient Stock,Slow Moving,0.10%,71.35%,A
+P0004,Charger,Electronics,Madurai,71,₹ 726,"₹ 1,076.57",39,20,Supplier A,"₹ 51,546",Sufficient Stock,Slow Moving,0.10%,71.45%,A
+P0744,Toothpaste,Personal Care,Coimbatore,99,₹ 520,₹ 675.93,16,35,Supplier D,"₹ 51,480",Sufficient Stock,Slow Moving,0.10%,71.55%,A
+P0700,Brush,Home Care,Madurai,139,₹ 370,₹ 505.07,60,12,Supplier D,"₹ 51,430",Sufficient Stock,Medium Moving,0.10%,71.65%,A
+P0788,Face Wash,Personal Care,Madurai,249,₹ 206,₹ 239.89,44,13,Supplier A,"₹ 51,294",Sufficient Stock,Slow Moving,0.10%,71.76%,A
+P0603,Toothpaste,Personal Care,Trichy,89,₹ 576,₹ 697.03,82,29,Supplier B,"₹ 51,264",Sufficient Stock,Medium Moving,0.10%,71.86%,A
+P0379,Shampoo,Personal Care,Madurai,213,₹ 240,₹ 272.76,83,17,Supplier C,"₹ 51,120",Sufficient Stock,Medium Moving,0.10%,71.96%,A
+P0711,Mouse,Electronics,Trichy,164,₹ 311,₹ 453.26,106,32,Supplier D,"₹ 51,004",Sufficient Stock,Fast Moving,0.10%,72.06%,A
+P0784,Cleaner,Home Care,Coimbatore,113,₹ 450,₹ 529.03,5,10,Supplier B,"₹ 50,850",Sufficient Stock,Slow Moving,0.10%,72.16%,A
+P0279,T-Shirt,Clothing,Trichy,131,₹ 388,₹ 442.10,127,33,Supplier D,"₹ 50,828",Sufficient Stock,Fast Moving,0.10%,72.27%,A
+P0993,Sugar,Grocery,Coimbatore,149,₹ 339,₹ 415.10,111,27,Supplier B,"₹ 50,511",Sufficient Stock,Fast Moving,0.10%,72.37%,A
+P0576,Comb,Personal Care,Madurai,105,₹ 481,₹ 693.45,42,14,Supplier B,"₹ 50,505",Sufficient Stock,Slow Moving,0.10%,72.47%,A
+P0877,Detergent,Home Care,Madurai,210,₹ 240,₹ 304.16,72,23,Supplier B,"₹ 50,400",Sufficient Stock,Medium Moving,0.10%,72.57%,A
+P0165,Comb,Personal Care,Coimbatore,231,₹ 218,₹ 303.23,89,30,Supplier B,"₹ 50,358",Sufficient Stock,Medium Moving,0.10%,72.67%,A
+P0855,Brush,Home Care,Madurai,108,₹ 466,₹ 542.30,9,14,Supplier A,"₹ 50,328",Sufficient Stock,Slow Moving,0.10%,72.77%,A
+P0178,USB Cable,Electronics,Madurai,49,"₹ 1,025","₹ 1,191.03",57,19,Supplier A,"₹ 50,225",Sufficient Stock,Medium Moving,0.10%,72.87%,A
+P0955,Flour,Grocery,Coimbatore,246,₹ 204,₹ 288.60,4,17,Supplier D,"₹ 50,184",Sufficient Stock,Slow Moving,0.10%,72.97%,A
+P0440,Jacket,Clothing,Chennai,242,₹ 207,₹ 246.10,85,17,Supplier C,"₹ 50,094",Sufficient Stock,Medium Moving,0.10%,73.07%,A
+P0357,Brush,Home Care,Trichy,160,₹ 313,₹ 397.33,128,22,Supplier A,"₹ 50,080",Sufficient Stock,Fast Moving,0.10%,73.17%,A
+P0305,T-Shirt,Clothing,Madurai,184,₹ 272,₹ 349.02,126,14,Supplier C,"₹ 50,048",Sufficient Stock,Fast Moving,0.10%,73.27%,A
+P0935,Socks,Clothing,Chennai,225,₹ 222,₹ 247.48,77,20,Supplier D,"₹ 49,950",Sufficient Stock,Medium Moving,0.10%,73.37%,A
+P0595,Toothpaste,Personal Care,Coimbatore,99,₹ 504,₹ 586.38,79,33,Supplier A,"₹ 49,896",Sufficient Stock,Medium Moving,0.10%,73.47%,A
+P0194,Tea,Grocery,Coimbatore,187,₹ 266,₹ 306.79,26,21,Supplier C,"₹ 49,742",Sufficient Stock,Slow Moving,0.10%,73.57%,A
+P0964,Jacket,Clothing,Madurai,114,₹ 436,₹ 616.13,21,14,Supplier C,"₹ 49,704",Sufficient Stock,Slow Moving,0.10%,73.67%,A
+P0090,Lotion,Personal Care,Trichy,198,₹ 251,₹ 321.33,133,24,Supplier C,"₹ 49,698",Sufficient Stock,Fast Moving,0.10%,73.77%,A
+P0083,Brush,Home Care,Coimbatore,88,₹ 563,₹ 698.53,108,24,Supplier C,"₹ 49,544",Sufficient Stock,Fast Moving,0.10%,73.87%,A
+P0349,Charger,Electronics,Chennai,164,₹ 302,₹ 396.29,36,10,Supplier B,"₹ 49,528",Sufficient Stock,Slow Moving,0.10%,73.97%,A
+P0795,Comb,Personal Care,Madurai,200,₹ 247,₹ 273.93,71,27,Supplier D,"₹ 49,400",Sufficient Stock,Medium Moving,0.10%,74.06%,A
+P0408,Comb,Personal Care,Coimbatore,169,₹ 291,₹ 347.75,72,11,Supplier D,"₹ 49,179",Sufficient Stock,Medium Moving,0.10%,74.16%,A
+P0169,Shampoo,Personal Care,Coimbatore,129,₹ 380,₹ 488.18,18,11,Supplier A,"₹ 49,020",Sufficient Stock,Slow Moving,0.10%,74.26%,A
+P0558,Detergent,Home Care,Coimbatore,188,₹ 260,₹ 307.50,61,16,Supplier B,"₹ 48,880",Sufficient Stock,Medium Moving,0.10%,74.36%,A
+P0191,Comb,Personal Care,Coimbatore,183,₹ 267,₹ 339.54,36,29,Supplier C,"₹ 48,861",Sufficient Stock,Slow Moving,0.10%,74.46%,A
+P0080,USB Cable,Electronics,Coimbatore,87,₹ 559,₹ 739.17,71,26,Supplier B,"₹ 48,633",Sufficient Stock,Medium Moving,0.10%,74.55%,A
+P0950,Brush,Home Care,Coimbatore,144,₹ 337,₹ 476.03,115,25,Supplier B,"₹ 48,528",Sufficient Stock,Fast Moving,0.10%,74.65%,A
+P0585,Coffee,Grocery,Chennai,152,₹ 319,₹ 420.85,59,16,Supplier D,"₹ 48,488",Sufficient Stock,Medium Moving,0.10%,74.75%,A
+P0915,Brush,Home Care,Coimbatore,141,₹ 343,₹ 499.80,16,23,Supplier D,"₹ 48,363",Sufficient Stock,Slow Moving,0.10%,74.84%,A
+P0217,Flour,Grocery,Trichy,166,₹ 291,₹ 392.05,53,10,Supplier D,"₹ 48,306",Sufficient Stock,Medium Moving,0.10%,74.94%,A
+P0091,Lotion,Personal Care,Chennai,145,₹ 332,₹ 491.04,15,16,Supplier B,"₹ 48,140",Sufficient Stock,Slow Moving,0.10%,75.04%,A
+P0753,Rice,Grocery,Coimbatore,237,₹ 203,₹ 257.10,22,35,Supplier D,"₹ 48,111",Sufficient Stock,Slow Moving,0.10%,75.13%,A
+P0278,Detergent,Home Care,Trichy,82,₹ 585,₹ 752.60,72,30,Supplier C,"₹ 47,970",Sufficient Stock,Medium Moving,0.10%,75.23%,A
+P0105,Flour,Grocery,Coimbatore,181,₹ 265,₹ 349.89,40,27,Supplier D,"₹ 47,965",Sufficient Stock,Slow Moving,0.10%,75.32%,A
+P0242,Detergent,Home Care,Coimbatore,211,₹ 226,₹ 332.95,137,32,Supplier C,"₹ 47,686",Sufficient Stock,Fast Moving,0.10%,75.42%,A
+P0899,Rice,Grocery,Madurai,87,₹ 545,₹ 740.68,118,32,Supplier B,"₹ 47,415",Sufficient Stock,Fast Moving,0.09%,75.51%,A
+P0605,Lotion,Personal Care,Coimbatore,226,₹ 209,₹ 294.77,4,17,Supplier C,"₹ 47,234",Sufficient Stock,Slow Moving,0.09%,75.61%,A
+P0248,Rice,Grocery,Coimbatore,145,₹ 325,₹ 394.49,27,30,Supplier D,"₹ 47,125",Sufficient Stock,Slow Moving,0.09%,75.70%,A
+P0651,Socks,Clothing,Madurai,190,₹ 247,₹ 278.23,51,24,Supplier D,"₹ 46,930",Sufficient Stock,Medium Moving,0.09%,75.80%,A
+P0979,Face Wash,Personal Care,Coimbatore,217,₹ 216,₹ 296.41,5,24,Supplier A,"₹ 46,872",Sufficient Stock,Slow Moving,0.09%,75.89%,A
+P0263,Cleaner,Home Care,Trichy,114,₹ 411,₹ 465.29,96,31,Supplier B,"₹ 46,854",Sufficient Stock,Medium Moving,0.09%,75.98%,A
+P0403,Rice,Grocery,Madurai,112,₹ 415,₹ 603.34,107,25,Supplier D,"₹ 46,480",Sufficient Stock,Fast Moving,0.09%,76.08%,A
+P0726,Tea,Grocery,Chennai,97,₹ 479,₹ 545.56,80,27,Supplier C,"₹ 46,463",Sufficient Stock,Medium Moving,0.09%,76.17%,A
+P0272,Face Wash,Personal Care,Coimbatore,104,₹ 446,₹ 557.76,38,34,Supplier D,"₹ 46,384",Sufficient Stock,Slow Moving,0.09%,76.26%,A
+P0451,Sugar,Grocery,Madurai,186,₹ 249,₹ 347.01,33,28,Supplier B,"₹ 46,314",Sufficient Stock,Slow Moving,0.09%,76.35%,A
+P0575,T-Shirt,Clothing,Coimbatore,154,₹ 293,₹ 426.34,101,34,Supplier C,"₹ 45,122",Sufficient Stock,Fast Moving,0.09%,76.44%,A
+P0479,Brush,Home Care,Trichy,129,₹ 349,₹ 520.64,98,32,Supplier B,"₹ 45,021",Sufficient Stock,Medium Moving,0.09%,76.53%,A
+P0892,Mop,Home Care,Coimbatore,152,₹ 295,₹ 438.93,1,30,Supplier D,"₹ 44,840",Sufficient Stock,Slow Moving,0.09%,76.62%,A
+P0824,Cleaner,Home Care,Chennai,142,₹ 315,₹ 387.84,10,13,Supplier D,"₹ 44,730",Sufficient Stock,Slow Moving,0.09%,76.71%,A
+P0456,Detergent,Home Care,Madurai,199,₹ 224,₹ 278.47,67,23,Supplier C,"₹ 44,576",Sufficient Stock,Medium Moving,0.09%,76.80%,A
+P0885,Face Wash,Personal Care,Madurai,80,₹ 549,₹ 673.19,111,25,Supplier B,"₹ 43,920",Sufficient Stock,Fast Moving,0.09%,76.89%,A
+P0640,Sugar,Grocery,Trichy,78,₹ 562,₹ 706.64,85,15,Supplier A,"₹ 43,836",Sufficient Stock,Medium Moving,0.09%,76.98%,A
+P0952,Flour,Grocery,Trichy,99,₹ 439,₹ 542.43,59,11,Supplier D,"₹ 43,461",Sufficient Stock,Medium Moving,0.09%,77.06%,A
+P0866,Jeans,Clothing,Coimbatore,234,₹ 184,₹ 267.13,112,34,Supplier D,"₹ 43,056",Sufficient Stock,Fast Moving,0.09%,77.15%,A
+P0916,Coffee,Grocery,Chennai,114,₹ 375,₹ 436.70,111,33,Supplier B,"₹ 42,750",Sufficient Stock,Fast Moving,0.09%,77.24%,A
+P0256,Brush,Home Care,Trichy,106,₹ 402,₹ 563.98,140,35,Supplier B,"₹ 42,612",Sufficient Stock,Fast Moving,0.09%,77.32%,A
+P0459,Charger,Electronics,Chennai,67,₹ 636,₹ 724.99,118,15,Supplier A,"₹ 42,612",Sufficient Stock,Fast Moving,0.09%,77.41%,A
+P0983,Charger,Electronics,Madurai,234,₹ 182,₹ 212.17,63,19,Supplier A,"₹ 42,588",Sufficient Stock,Medium Moving,0.09%,77.49%,A
+P0145,Brush,Home Care,Trichy,75,₹ 563,₹ 641.63,116,32,Supplier A,"₹ 42,225",Sufficient Stock,Fast Moving,0.08%,77.58%,A
+P0708,Socks,Clothing,Madurai,97,₹ 435,₹ 593.77,111,25,Supplier B,"₹ 42,195",Sufficient Stock,Fast Moving,0.08%,77.66%,A
+P0239,Jeans,Clothing,Coimbatore,81,₹ 520,₹ 688.58,122,35,Supplier C,"₹ 42,120",Sufficient Stock,Fast Moving,0.08%,77.74%,A
+P0377,Mouse,Electronics,Coimbatore,115,₹ 366,₹ 462.11,119,27,Supplier C,"₹ 42,090",Sufficient Stock,Fast Moving,0.08%,77.83%,A
+P0439,Face Wash,Personal Care,Madurai,215,₹ 194,₹ 236.20,142,25,Supplier B,"₹ 41,710",Sufficient Stock,Fast Moving,0.08%,77.91%,A
+P0055,Comb,Personal Care,Trichy,119,₹ 349,₹ 478.22,113,26,Supplier D,"₹ 41,531",Sufficient Stock,Fast Moving,0.08%,77.99%,A
+P0192,Earphones,Electronics,Coimbatore,47,₹ 883,₹ 995.20,21,26,Supplier A,"₹ 41,501",Sufficient Stock,Slow Moving,0.08%,78.08%,A
+P0025,Charger,Electronics,Chennai,48,₹ 863,"₹ 1,176.78",24,21,Supplier D,"₹ 41,424",Sufficient Stock,Slow Moving,0.08%,78.16%,A
+P0583,Cleaner,Home Care,Madurai,105,₹ 394,₹ 481.24,66,10,Supplier B,"₹ 41,370",Sufficient Stock,Medium Moving,0.08%,78.24%,A
+P0748,Coffee,Grocery,Chennai,213,₹ 194,₹ 222.26,16,29,Supplier B,"₹ 41,322",Sufficient Stock,Slow Moving,0.08%,78.32%,A
+P0661,Toothpaste,Personal Care,Madurai,222,₹ 186,₹ 261.83,37,11,Supplier D,"₹ 41,292",Sufficient Stock,Slow Moving,0.08%,78.41%,A
+P0590,Mouse,Electronics,Trichy,68,₹ 607,₹ 844.24,32,17,Supplier A,"₹ 41,276",Sufficient Stock,Slow Moving,0.08%,78.49%,A
+P0701,Flour,Grocery,Chennai,83,₹ 494,₹ 705.83,142,15,Supplier C,"₹ 41,002",Sufficient Stock,Fast Moving,0.08%,78.57%,A
+P0050,Flour,Grocery,Trichy,88,₹ 464,₹ 622.91,80,26,Supplier A,"₹ 40,832",Sufficient Stock,Medium Moving,0.08%,78.65%,A
+P0074,Jacket,Clothing,Chennai,101,₹ 404,₹ 540.08,50,30,Supplier B,"₹ 40,804",Sufficient Stock,Medium Moving,0.08%,78.73%,A
+P0644,Jacket,Clothing,Madurai,114,₹ 357,₹ 422.22,138,14,Supplier B,"₹ 40,698",Sufficient Stock,Fast Moving,0.08%,78.82%,A
+P0791,Mop,Home Care,Coimbatore,242,₹ 168,₹ 195.29,117,33,Supplier C,"₹ 40,656",Sufficient Stock,Fast Moving,0.08%,78.90%,A
+P0657,Shampoo,Personal Care,Madurai,199,₹ 204,₹ 256.47,149,20,Supplier D,"₹ 40,596",Sufficient Stock,Fast Moving,0.08%,78.98%,A
+P0431,Toothpaste,Personal Care,Madurai,165,₹ 246,₹ 297.08,57,23,Supplier A,"₹ 40,590",Sufficient Stock,Medium Moving,0.08%,79.06%,A
+P0218,Face Wash,Personal Care,Trichy,123,₹ 329,₹ 401.04,62,12,Supplier A,"₹ 40,467",Sufficient Stock,Medium Moving,0.08%,79.14%,A
+P0512,Socks,Clothing,Madurai,84,₹ 481,₹ 637.91,78,21,Supplier C,"₹ 40,404",Sufficient Stock,Medium Moving,0.08%,79.22%,A
+P0859,Soap,Home Care,Coimbatore,153,₹ 263,₹ 323.94,31,28,Supplier D,"₹ 40,239",Sufficient Stock,Slow Moving,0.08%,79.30%,A
+P0209,Jeans,Clothing,Madurai,203,₹ 198,₹ 227.41,92,16,Supplier B,"₹ 40,194",Sufficient Stock,Medium Moving,0.08%,79.38%,A
+P0419,Face Wash,Personal Care,Chennai,133,₹ 302,₹ 427.22,117,29,Supplier D,"₹ 40,166",Sufficient Stock,Fast Moving,0.08%,79.46%,A
+P0552,Shampoo,Personal Care,Chennai,75,₹ 535,₹ 760.33,87,18,Supplier C,"₹ 40,125",Sufficient Stock,Medium Moving,0.08%,79.54%,A
+P0336,Face Wash,Personal Care,Madurai,71,₹ 565,₹ 694.65,137,32,Supplier C,"₹ 40,115",Sufficient Stock,Fast Moving,0.08%,79.62%,A
+P0058,Mop,Home Care,Trichy,183,₹ 219,₹ 275.91,98,14,Supplier A,"₹ 40,077",Sufficient Stock,Medium Moving,0.08%,79.70%,A
+P0871,Lotion,Personal Care,Madurai,115,₹ 347,₹ 417.88,122,31,Supplier C,"₹ 39,905",Sufficient Stock,Fast Moving,0.08%,79.78%,A
+P0635,Comb,Personal Care,Madurai,140,₹ 284,₹ 391.36,123,31,Supplier A,"₹ 39,760",Sufficient Stock,Fast Moving,0.08%,79.86%,A
+P0011,Face Wash,Personal Care,Trichy,167,₹ 237,₹ 344.57,127,30,Supplier D,"₹ 39,579",Sufficient Stock,Fast Moving,0.08%,79.94%,A
+P0569,Cleaner,Home Care,Chennai,143,₹ 276,₹ 347.58,145,32,Supplier B,"₹ 39,468",Sufficient Stock,Fast Moving,0.08%,80.02%,B
+P0140,Tea,Grocery,Chennai,150,₹ 263,₹ 307.63,82,11,Supplier B,"₹ 39,450",Sufficient Stock,Medium Moving,0.08%,80.10%,B
+P0611,Flour,Grocery,Chennai,135,₹ 292,₹ 418.66,10,12,Supplier B,"₹ 39,420",Sufficient Stock,Slow Moving,0.08%,80.18%,B
+P0749,Sugar,Grocery,Coimbatore,86,₹ 456,₹ 523.63,102,31,Supplier B,"₹ 39,216",Sufficient Stock,Fast Moving,0.08%,80.26%,B
+P0581,Lotion,Personal Care,Madurai,248,₹ 158,₹ 211.14,138,24,Supplier D,"₹ 39,184",Sufficient Stock,Fast Moving,0.08%,80.33%,B
+P0100,Coffee,Grocery,Coimbatore,104,₹ 376,₹ 514.39,85,15,Supplier C,"₹ 39,104",Sufficient Stock,Medium Moving,0.08%,80.41%,B
+P0967,Jeans,Clothing,Madurai,72,₹ 542,₹ 756.45,11,28,Supplier A,"₹ 39,024",Sufficient Stock,Slow Moving,0.08%,80.49%,B
+P0497,Coffee,Grocery,Chennai,138,₹ 282,₹ 413.00,72,34,Supplier C,"₹ 38,916",Sufficient Stock,Medium Moving,0.08%,80.57%,B
+P0772,USB Cable,Electronics,Chennai,61,₹ 635,₹ 820.36,23,19,Supplier B,"₹ 38,735",Sufficient Stock,Slow Moving,0.08%,80.64%,B
+P0254,Rice,Grocery,Trichy,78,₹ 496,₹ 681.72,40,32,Supplier C,"₹ 38,688",Sufficient Stock,Slow Moving,0.08%,80.72%,B
+P0472,Comb,Personal Care,Coimbatore,167,₹ 231,₹ 287.67,116,11,Supplier B,"₹ 38,577",Sufficient Stock,Fast Moving,0.08%,80.80%,B
+P0799,Cleaner,Home Care,Trichy,206,₹ 187,₹ 216.14,108,28,Supplier A,"₹ 38,522",Sufficient Stock,Fast Moving,0.08%,80.88%,B
+P0597,Sugar,Grocery,Madurai,83,₹ 464,₹ 657.84,3,28,Supplier A,"₹ 38,512",Sufficient Stock,Slow Moving,0.08%,80.95%,B
+P0980,Soap,Home Care,Coimbatore,110,₹ 350,₹ 402.04,104,26,Supplier D,"₹ 38,500",Sufficient Stock,Fast Moving,0.08%,81.03%,B
+P0669,Shampoo,Personal Care,Chennai,120,₹ 319,₹ 439.53,34,18,Supplier C,"₹ 38,280",Sufficient Stock,Slow Moving,0.08%,81.11%,B
+P0037,USB Cable,Electronics,Coimbatore,225,₹ 170,₹ 206.38,62,24,Supplier C,"₹ 38,250",Sufficient Stock,Medium Moving,0.08%,81.18%,B
+P0104,USB Cable,Electronics,Trichy,33,"₹ 1,154","₹ 1,676.00",73,25,Supplier A,"₹ 38,082",Sufficient Stock,Medium Moving,0.08%,81.26%,B
+P0350,Cleaner,Home Care,Trichy,160,₹ 238,₹ 320.45,38,24,Supplier B,"₹ 38,080",Sufficient Stock,Slow Moving,0.08%,81.33%,B
+P0230,Earphones,Electronics,Coimbatore,35,"₹ 1,085","₹ 1,264.03",83,29,Supplier C,"₹ 37,975",Sufficient Stock,Medium Moving,0.08%,81.41%,B
+P0111,Cleaner,Home Care,Trichy,178,₹ 213,₹ 254.20,61,34,Supplier D,"₹ 37,914",Sufficient Stock,Medium Moving,0.08%,81.49%,B
+P0766,Mop,Home Care,Madurai,194,₹ 195,₹ 283.64,87,29,Supplier B,"₹ 37,830",Sufficient Stock,Medium Moving,0.08%,81.56%,B
+P0761,Comb,Personal Care,Coimbatore,107,₹ 353,₹ 420.78,50,13,Supplier C,"₹ 37,771",Sufficient Stock,Medium Moving,0.08%,81.64%,B
+P0997,Face Wash,Personal Care,Chennai,84,₹ 448,₹ 574.21,41,35,Supplier A,"₹ 37,632",Sufficient Stock,Slow Moving,0.08%,81.71%,B
+P0040,Jeans,Clothing,Coimbatore,129,₹ 290,₹ 424.02,125,11,Supplier A,"₹ 37,410",Sufficient Stock,Fast Moving,0.07%,81.79%,B
+P0207,Socks,Clothing,Trichy,156,₹ 239,₹ 282.04,73,14,Supplier A,"₹ 37,284",Sufficient Stock,Medium Moving,0.07%,81.86%,B
+P0965,Toothpaste,Personal Care,Trichy,137,₹ 271,₹ 302.63,108,24,Supplier C,"₹ 37,127",Sufficient Stock,Fast Moving,0.07%,81.94%,B
+P0567,Tea,Grocery,Trichy,142,₹ 261,₹ 307.57,110,35,Supplier B,"₹ 37,062",Sufficient Stock,Fast Moving,0.07%,82.01%,B
+P0147,Soap,Home Care,Coimbatore,109,₹ 340,₹ 424.90,80,14,Supplier D,"₹ 37,060",Sufficient Stock,Medium Moving,0.07%,82.08%,B
+P0460,T-Shirt,Clothing,Chennai,109,₹ 340,₹ 489.77,29,11,Supplier A,"₹ 37,060",Sufficient Stock,Slow Moving,0.07%,82.16%,B
+P0868,Sugar,Grocery,Coimbatore,129,₹ 287,₹ 364.02,16,33,Supplier C,"₹ 37,023",Sufficient Stock,Slow Moving,0.07%,82.23%,B
+P0733,T-Shirt,Clothing,Coimbatore,199,₹ 185,₹ 261.01,18,22,Supplier D,"₹ 36,815",Sufficient Stock,Slow Moving,0.07%,82.31%,B
+P0703,Sugar,Grocery,Chennai,227,₹ 162,₹ 227.26,148,31,Supplier B,"₹ 36,774",Sufficient Stock,Fast Moving,0.07%,82.38%,B
+P0212,Shampoo,Personal Care,Chennai,248,₹ 148,₹ 189.44,81,31,Supplier C,"₹ 36,704",Sufficient Stock,Medium Moving,0.07%,82.45%,B
+P0269,Earphones,Electronics,Coimbatore,59,₹ 622,₹ 827.88,147,34,Supplier C,"₹ 36,698",Sufficient Stock,Fast Moving,0.07%,82.53%,B
+P0666,Shirt,Clothing,Coimbatore,218,₹ 168,₹ 207.05,8,12,Supplier A,"₹ 36,624",Sufficient Stock,Slow Moving,0.07%,82.60%,B
+P0177,Earphones,Electronics,Coimbatore,165,₹ 221,₹ 244.71,108,19,Supplier B,"₹ 36,465",Sufficient Stock,Fast Moving,0.07%,82.67%,B
+P0966,Mouse,Electronics,Coimbatore,238,₹ 153,₹ 204.89,123,31,Supplier D,"₹ 36,414",Sufficient Stock,Fast Moving,0.07%,82.74%,B
+P0736,Earphones,Electronics,Coimbatore,27,"₹ 1,347","₹ 1,537.35",113,12,Supplier A,"₹ 36,369",Sufficient Stock,Fast Moving,0.07%,82.82%,B
+P0053,Face Wash,Personal Care,Coimbatore,83,₹ 438,₹ 578.93,103,16,Supplier D,"₹ 36,354",Sufficient Stock,Fast Moving,0.07%,82.89%,B
+P0906,Keyboard,Electronics,Chennai,191,₹ 190,₹ 241.97,66,10,Supplier A,"₹ 36,290",Sufficient Stock,Medium Moving,0.07%,82.96%,B
+P0067,Soap,Home Care,Madurai,86,₹ 418,₹ 600.33,103,14,Supplier A,"₹ 35,948",Sufficient Stock,Fast Moving,0.07%,83.03%,B
+P0398,Cleaner,Home Care,Coimbatore,181,₹ 198,₹ 235.48,143,28,Supplier B,"₹ 35,838",Sufficient Stock,Fast Moving,0.07%,83.11%,B
+P0559,Face Wash,Personal Care,Chennai,199,₹ 179,₹ 262.79,27,31,Supplier D,"₹ 35,621",Sufficient Stock,Slow Moving,0.07%,83.18%,B
+P0956,Flour,Grocery,Chennai,102,₹ 348,₹ 451.21,150,10,Supplier C,"₹ 35,496",Sufficient Stock,Fast Moving,0.07%,83.25%,B
+P0834,Mop,Home Care,Coimbatore,66,₹ 536,₹ 763.15,138,27,Supplier A,"₹ 35,376",Sufficient Stock,Fast Moving,0.07%,83.32%,B
+P0775,Shampoo,Personal Care,Madurai,109,₹ 323,₹ 457.07,69,12,Supplier C,"₹ 35,207",Sufficient Stock,Medium Moving,0.07%,83.39%,B
+P0534,Coffee,Grocery,Chennai,230,₹ 153,₹ 223.19,138,34,Supplier D,"₹ 35,190",Sufficient Stock,Fast Moving,0.07%,83.46%,B
+P0566,Socks,Clothing,Madurai,115,₹ 306,₹ 456.46,46,31,Supplier B,"₹ 35,190",Sufficient Stock,Slow Moving,0.07%,83.53%,B
+P0079,Brush,Home Care,Trichy,86,₹ 408,₹ 587.68,7,15,Supplier D,"₹ 35,088",Sufficient Stock,Slow Moving,0.07%,83.60%,B
+P0031,Keyboard,Electronics,Chennai,55,₹ 637,₹ 891.28,14,11,Supplier A,"₹ 35,035",Sufficient Stock,Slow Moving,0.07%,83.67%,B
+P0996,Mouse,Electronics,Trichy,48,₹ 729,₹ 976.79,121,20,Supplier C,"₹ 34,992",Sufficient Stock,Fast Moving,0.07%,83.74%,B
+P0587,Coffee,Grocery,Coimbatore,132,₹ 265,₹ 360.24,69,27,Supplier C,"₹ 34,980",Sufficient Stock,Medium Moving,0.07%,83.81%,B
+P0918,Lotion,Personal Care,Trichy,226,₹ 154,₹ 228.52,75,31,Supplier C,"₹ 34,804",Sufficient Stock,Medium Moving,0.07%,83.88%,B
+P0138,Flour,Grocery,Madurai,150,₹ 232,₹ 285.69,55,14,Supplier A,"₹ 34,800",Sufficient Stock,Medium Moving,0.07%,83.95%,B
+P0662,T-Shirt,Clothing,Chennai,73,₹ 476,₹ 694.68,46,16,Supplier A,"₹ 34,748",Sufficient Stock,Slow Moving,0.07%,84.02%,B
+P0061,Lotion,Personal Care,Trichy,190,₹ 182,₹ 219.07,121,17,Supplier C,"₹ 34,580",Sufficient Stock,Fast Moving,0.07%,84.09%,B
+P0389,Comb,Personal Care,Madurai,99,₹ 349,₹ 387.54,69,29,Supplier B,"₹ 34,551",Sufficient Stock,Medium Moving,0.07%,84.16%,B
+P0565,Brush,Home Care,Trichy,93,₹ 371,₹ 471.01,47,23,Supplier C,"₹ 34,503",Sufficient Stock,Slow Moving,0.07%,84.22%,B
+P0818,Flour,Grocery,Madurai,150,₹ 230,₹ 314.70,51,10,Supplier A,"₹ 34,500",Sufficient Stock,Medium Moving,0.07%,84.29%,B
+P0285,Coffee,Grocery,Chennai,215,₹ 160,₹ 221.26,59,10,Supplier B,"₹ 34,400",Sufficient Stock,Medium Moving,0.07%,84.36%,B
+P0331,Tea,Grocery,Madurai,137,₹ 250,₹ 353.07,73,28,Supplier D,"₹ 34,250",Sufficient Stock,Medium Moving,0.07%,84.43%,B
+P0671,Brush,Home Care,Coimbatore,109,₹ 314,₹ 411.39,81,29,Supplier C,"₹ 34,226",Sufficient Stock,Medium Moving,0.07%,84.50%,B
+P0953,Shirt,Clothing,Coimbatore,181,₹ 189,₹ 250.31,6,13,Supplier A,"₹ 34,209",Sufficient Stock,Slow Moving,0.07%,84.57%,B
+P0487,Lotion,Personal Care,Chennai,130,₹ 263,₹ 386.77,73,22,Supplier D,"₹ 34,190",Sufficient Stock,Medium Moving,0.07%,84.64%,B
+P0466,Flour,Grocery,Chennai,57,₹ 598,₹ 761.34,86,33,Supplier B,"₹ 34,086",Sufficient Stock,Medium Moving,0.07%,84.70%,B
+P0647,Socks,Clothing,Coimbatore,77,₹ 441,₹ 511.91,113,16,Supplier A,"₹ 33,957",Sufficient Stock,Fast Moving,0.07%,84.77%,B
+P0570,Sugar,Grocery,Trichy,121,₹ 280,₹ 391.39,24,18,Supplier C,"₹ 33,880",Sufficient Stock,Slow Moving,0.07%,84.84%,B
+P0309,Flour,Grocery,Madurai,151,₹ 224,₹ 307.48,139,27,Supplier A,"₹ 33,824",Sufficient Stock,Fast Moving,0.07%,84.91%,B
+P0054,Detergent,Home Care,Chennai,103,₹ 328,₹ 400.67,140,16,Supplier D,"₹ 33,784",Sufficient Stock,Fast Moving,0.07%,84.97%,B
+P0303,Comb,Personal Care,Madurai,175,₹ 193,₹ 223.02,97,19,Supplier C,"₹ 33,775",Sufficient Stock,Medium Moving,0.07%,85.04%,B
+P0445,Rice,Grocery,Madurai,70,₹ 482,₹ 641.31,53,15,Supplier D,"₹ 33,740",Sufficient Stock,Medium Moving,0.07%,85.11%,B
+P0929,Jeans,Clothing,Trichy,192,₹ 175,₹ 247.61,135,14,Supplier D,"₹ 33,600",Sufficient Stock,Fast Moving,0.07%,85.18%,B
+P0302,Soap,Home Care,Chennai,105,₹ 318,₹ 442.00,99,27,Supplier B,"₹ 33,390",Sufficient Stock,Medium Moving,0.07%,85.24%,B
+P0735,Lotion,Personal Care,Chennai,165,₹ 202,₹ 233.82,125,34,Supplier D,"₹ 33,330",Sufficient Stock,Fast Moving,0.07%,85.31%,B
+P0413,Socks,Clothing,Coimbatore,67,₹ 496,₹ 657.55,57,14,Supplier A,"₹ 33,232",Sufficient Stock,Medium Moving,0.07%,85.38%,B
+P0777,T-Shirt,Clothing,Chennai,165,₹ 199,₹ 263.54,143,34,Supplier B,"₹ 32,835",Sufficient Stock,Fast Moving,0.07%,85.44%,B
+P0864,Jacket,Clothing,Chennai,79,₹ 413,₹ 542.67,92,17,Supplier D,"₹ 32,627",Sufficient Stock,Medium Moving,0.07%,85.51%,B
+P0276,Sugar,Grocery,Madurai,55,₹ 592,₹ 857.09,122,20,Supplier C,"₹ 32,560",Sufficient Stock,Fast Moving,0.07%,85.57%,B
+P0202,Tea,Grocery,Chennai,70,₹ 465,₹ 636.34,14,22,Supplier C,"₹ 32,550",Sufficient Stock,Slow Moving,0.07%,85.64%,B
+P0564,Shampoo,Personal Care,Madurai,92,₹ 353,₹ 465.76,66,17,Supplier C,"₹ 32,476",Sufficient Stock,Medium Moving,0.06%,85.70%,B
+P0490,Keyboard,Electronics,Chennai,30,"₹ 1,082","₹ 1,375.66",96,27,Supplier C,"₹ 32,460",Sufficient Stock,Medium Moving,0.06%,85.77%,B
+P0546,Shampoo,Personal Care,Trichy,163,₹ 199,₹ 219.75,126,31,Supplier C,"₹ 32,437",Sufficient Stock,Fast Moving,0.06%,85.83%,B
+P0237,Brush,Home Care,Trichy,80,₹ 405,₹ 593.26,44,20,Supplier C,"₹ 32,400",Sufficient Stock,Slow Moving,0.06%,85.90%,B
+P0771,Coffee,Grocery,Chennai,61,₹ 527,₹ 725.82,21,23,Supplier B,"₹ 32,147",Sufficient Stock,Slow Moving,0.06%,85.96%,B
+P0464,Lotion,Personal Care,Coimbatore,156,₹ 205,₹ 275.63,97,31,Supplier B,"₹ 31,980",Sufficient Stock,Medium Moving,0.06%,86.02%,B
+P0280,Jeans,Clothing,Chennai,80,₹ 399,₹ 528.68,105,17,Supplier B,"₹ 31,920",Sufficient Stock,Fast Moving,0.06%,86.09%,B
+P0271,Comb,Personal Care,Trichy,160,₹ 199,₹ 222.63,109,21,Supplier D,"₹ 31,840",Sufficient Stock,Fast Moving,0.06%,86.15%,B
+P0400,Shampoo,Personal Care,Madurai,154,₹ 206,₹ 279.31,81,13,Supplier D,"₹ 31,724",Sufficient Stock,Medium Moving,0.06%,86.21%,B
+P0600,Tea,Grocery,Chennai,179,₹ 177,₹ 203.61,137,17,Supplier C,"₹ 31,683",Sufficient Stock,Fast Moving,0.06%,86.28%,B
+P0415,Lotion,Personal Care,Chennai,121,₹ 261,₹ 328.32,76,32,Supplier A,"₹ 31,581",Sufficient Stock,Medium Moving,0.06%,86.34%,B
+P0500,Soap,Home Care,Chennai,137,₹ 230,₹ 321.71,111,14,Supplier A,"₹ 31,510",Sufficient Stock,Fast Moving,0.06%,86.40%,B
+P0704,Brush,Home Care,Trichy,99,₹ 318,₹ 374.69,147,31,Supplier C,"₹ 31,482",Sufficient Stock,Fast Moving,0.06%,86.47%,B
+P0629,Brush,Home Care,Madurai,143,₹ 220,₹ 263.32,134,18,Supplier D,"₹ 31,460",Sufficient Stock,Fast Moving,0.06%,86.53%,B
+P0188,Socks,Clothing,Trichy,194,₹ 162,₹ 218.07,120,12,Supplier A,"₹ 31,428",Sufficient Stock,Fast Moving,0.06%,86.59%,B
+P0676,Rice,Grocery,Chennai,87,₹ 361,₹ 517.25,101,16,Supplier C,"₹ 31,407",Sufficient Stock,Fast Moving,0.06%,86.66%,B
+P0738,Cleaner,Home Care,Trichy,179,₹ 175,₹ 232.72,84,26,Supplier D,"₹ 31,325",Sufficient Stock,Medium Moving,0.06%,86.72%,B
+P0351,Rice,Grocery,Trichy,192,₹ 163,₹ 202.22,31,23,Supplier C,"₹ 31,296",Sufficient Stock,Slow Moving,0.06%,86.78%,B
+P0758,Detergent,Home Care,Chennai,171,₹ 183,₹ 248.50,11,19,Supplier B,"₹ 31,293",Sufficient Stock,Slow Moving,0.06%,86.84%,B
+P0797,Socks,Clothing,Coimbatore,183,₹ 171,₹ 214.51,109,10,Supplier C,"₹ 31,293",Sufficient Stock,Fast Moving,0.06%,86.91%,B
+P0493,Tea,Grocery,Chennai,56,₹ 558,₹ 789.29,47,15,Supplier D,"₹ 31,248",Sufficient Stock,Slow Moving,0.06%,86.97%,B
+P0422,Sugar,Grocery,Trichy,103,₹ 302,₹ 336.88,36,20,Supplier B,"₹ 31,106",Sufficient Stock,Slow Moving,0.06%,87.03%,B
+P0372,Shirt,Clothing,Trichy,135,₹ 230,₹ 298.27,60,11,Supplier B,"₹ 31,050",Sufficient Stock,Medium Moving,0.06%,87.09%,B
+P0850,Flour,Grocery,Madurai,147,₹ 211,₹ 287.87,127,33,Supplier D,"₹ 31,017",Sufficient Stock,Fast Moving,0.06%,87.15%,B
+P0465,Mop,Home Care,Trichy,227,₹ 135,₹ 150.98,105,18,Supplier C,"₹ 30,645",Sufficient Stock,Fast Moving,0.06%,87.22%,B
+P0086,USB Cable,Electronics,Madurai,77,₹ 397,₹ 480.26,3,11,Supplier C,"₹ 30,569",Sufficient Stock,Slow Moving,0.06%,87.28%,B
+P0150,Tea,Grocery,Madurai,90,₹ 339,₹ 393.88,26,25,Supplier B,"₹ 30,510",Sufficient Stock,Slow Moving,0.06%,87.34%,B
+P0783,Detergent,Home Care,Coimbatore,133,₹ 229,₹ 290.05,5,31,Supplier B,"₹ 30,457",Sufficient Stock,Slow Moving,0.06%,87.40%,B
+P0934,Comb,Personal Care,Trichy,179,₹ 170,₹ 230.78,103,27,Supplier D,"₹ 30,430",Sufficient Stock,Fast Moving,0.06%,87.46%,B
+P0288,Mouse,Electronics,Madurai,134,₹ 227,₹ 267.13,38,26,Supplier C,"₹ 30,418",Sufficient Stock,Slow Moving,0.06%,87.52%,B
+P0133,Earphones,Electronics,Coimbatore,99,₹ 307,₹ 420.04,116,33,Supplier D,"₹ 30,393",Sufficient Stock,Fast Moving,0.06%,87.58%,B
+P0970,Jeans,Clothing,Trichy,87,₹ 349,₹ 517.78,53,20,Supplier A,"₹ 30,363",Sufficient Stock,Medium Moving,0.06%,87.64%,B
+P0353,Tea,Grocery,Madurai,132,₹ 230,₹ 321.80,130,19,Supplier A,"₹ 30,360",Sufficient Stock,Fast Moving,0.06%,87.70%,B
+P0120,Toothpaste,Personal Care,Trichy,118,₹ 257,₹ 308.95,65,10,Supplier D,"₹ 30,326",Sufficient Stock,Medium Moving,0.06%,87.76%,B
+P0198,T-Shirt,Clothing,Trichy,204,₹ 147,₹ 214.00,94,33,Supplier D,"₹ 29,988",Sufficient Stock,Medium Moving,0.06%,87.82%,B
+P0387,Rice,Grocery,Trichy,98,₹ 306,₹ 361.01,35,35,Supplier B,"₹ 29,988",Sufficient Stock,Slow Moving,0.06%,87.88%,B
+P0317,Sugar,Grocery,Trichy,79,₹ 376,₹ 531.55,87,26,Supplier D,"₹ 29,704",Sufficient Stock,Medium Moving,0.06%,87.94%,B
+P0335,Lotion,Personal Care,Madurai,157,₹ 189,₹ 269.40,35,35,Supplier A,"₹ 29,673",Sufficient Stock,Slow Moving,0.06%,88.00%,B
+P0652,Socks,Clothing,Chennai,109,₹ 272,₹ 365.34,103,22,Supplier C,"₹ 29,648",Sufficient Stock,Fast Moving,0.06%,88.06%,B
+P0073,T-Shirt,Clothing,Madurai,155,₹ 191,₹ 283.80,29,13,Supplier A,"₹ 29,605",Sufficient Stock,Slow Moving,0.06%,88.12%,B
+P0502,Toothpaste,Personal Care,Trichy,104,₹ 284,₹ 383.99,99,23,Supplier C,"₹ 29,536",Sufficient Stock,Medium Moving,0.06%,88.18%,B
+P0670,Lotion,Personal Care,Chennai,53,₹ 557,₹ 637.05,53,33,Supplier A,"₹ 29,521",Sufficient Stock,Medium Moving,0.06%,88.24%,B
+P0721,Toothpaste,Personal Care,Coimbatore,168,₹ 174,₹ 247.63,114,18,Supplier B,"₹ 29,232",Sufficient Stock,Fast Moving,0.06%,88.30%,B
+P0888,Mop,Home Care,Chennai,216,₹ 135,₹ 167.38,37,16,Supplier C,"₹ 29,160",Sufficient Stock,Slow Moving,0.06%,88.35%,B
+P0728,Detergent,Home Care,Madurai,133,₹ 219,₹ 268.34,86,10,Supplier A,"₹ 29,127",Sufficient Stock,Medium Moving,0.06%,88.41%,B
+P0710,Mouse,Electronics,Madurai,165,₹ 176,₹ 244.38,4,25,Supplier D,"₹ 29,040",Sufficient Stock,Slow Moving,0.06%,88.47%,B
+P0496,Tea,Grocery,Chennai,61,₹ 476,₹ 653.56,62,20,Supplier D,"₹ 29,036",Sufficient Stock,Medium Moving,0.06%,88.53%,B
+P0075,Tea,Grocery,Chennai,203,₹ 143,₹ 177.16,144,23,Supplier C,"₹ 29,029",Sufficient Stock,Fast Moving,0.06%,88.59%,B
+P0447,Rice,Grocery,Chennai,51,₹ 566,₹ 824.55,95,34,Supplier B,"₹ 28,866",Sufficient Stock,Medium Moving,0.06%,88.64%,B
+P0978,Flour,Grocery,Madurai,190,₹ 151,₹ 181.78,16,28,Supplier B,"₹ 28,690",Sufficient Stock,Slow Moving,0.06%,88.70%,B
+P0836,Rice,Grocery,Madurai,142,₹ 201,₹ 260.61,77,14,Supplier C,"₹ 28,542",Sufficient Stock,Medium Moving,0.06%,88.76%,B
+P0803,Brush,Home Care,Chennai,57,₹ 494,₹ 573.84,6,19,Supplier D,"₹ 28,158",Sufficient Stock,Slow Moving,0.06%,88.81%,B
+P0397,Shampoo,Personal Care,Madurai,77,₹ 364,₹ 542.49,82,33,Supplier D,"₹ 28,028",Sufficient Stock,Medium Moving,0.06%,88.87%,B
+P0103,Soap,Home Care,Trichy,132,₹ 212,₹ 286.23,92,34,Supplier A,"₹ 27,984",Sufficient Stock,Medium Moving,0.06%,88.93%,B
+P0794,Coffee,Grocery,Chennai,114,₹ 245,₹ 301.48,91,29,Supplier B,"₹ 27,930",Sufficient Stock,Medium Moving,0.06%,88.98%,B
+P0264,Shirt,Clothing,Madurai,137,₹ 202,₹ 281.01,100,17,Supplier A,"₹ 27,674",Sufficient Stock,Fast Moving,0.06%,89.04%,B
+P0917,Cleaner,Home Care,Madurai,59,₹ 468,₹ 624.81,129,31,Supplier C,"₹ 27,612",Sufficient Stock,Fast Moving,0.06%,89.09%,B
+P0253,Cleaner,Home Care,Chennai,77,₹ 357,₹ 430.05,149,21,Supplier B,"₹ 27,489",Sufficient Stock,Fast Moving,0.05%,89.15%,B
+P0307,T-Shirt,Clothing,Madurai,122,₹ 225,₹ 334.31,80,20,Supplier C,"₹ 27,450",Sufficient Stock,Medium Moving,0.05%,89.20%,B
+P0258,Flour,Grocery,Madurai,51,₹ 537,₹ 626.04,146,26,Supplier D,"₹ 27,387",Sufficient Stock,Fast Moving,0.05%,89.26%,B
+P0514,T-Shirt,Clothing,Trichy,173,₹ 157,₹ 201.77,84,21,Supplier C,"₹ 27,161",Sufficient Stock,Medium Moving,0.05%,89.31%,B
+P0526,Shampoo,Personal Care,Chennai,106,₹ 255,₹ 329.61,84,25,Supplier D,"₹ 27,030",Sufficient Stock,Medium Moving,0.05%,89.36%,B
+P0764,Charger,Electronics,Madurai,34,₹ 794,"₹ 1,074.13",117,18,Supplier B,"₹ 26,996",Sufficient Stock,Fast Moving,0.05%,89.42%,B
+P0542,Detergent,Home Care,Trichy,191,₹ 141,₹ 199.27,58,15,Supplier A,"₹ 26,931",Sufficient Stock,Medium Moving,0.05%,89.47%,B
+P0199,Cleaner,Home Care,Coimbatore,127,₹ 211,₹ 310.11,127,26,Supplier C,"₹ 26,797",Sufficient Stock,Fast Moving,0.05%,89.53%,B
+P0668,Rice,Grocery,Trichy,82,₹ 326,₹ 465.56,94,34,Supplier D,"₹ 26,732",Sufficient Stock,Medium Moving,0.05%,89.58%,B
+P0586,Lotion,Personal Care,Trichy,63,₹ 424,₹ 606.90,41,17,Supplier C,"₹ 26,712",Sufficient Stock,Slow Moving,0.05%,89.63%,B
+P0338,Tea,Grocery,Madurai,179,₹ 149,₹ 172.62,33,20,Supplier B,"₹ 26,671",Sufficient Stock,Slow Moving,0.05%,89.69%,B
+P0206,Rice,Grocery,Trichy,127,₹ 210,₹ 307.74,132,13,Supplier C,"₹ 26,670",Sufficient Stock,Fast Moving,0.05%,89.74%,B
+P0870,Detergent,Home Care,Chennai,80,₹ 332,₹ 379.92,147,17,Supplier B,"₹ 26,560",Sufficient Stock,Fast Moving,0.05%,89.79%,B
+P0809,Flour,Grocery,Coimbatore,139,₹ 191,₹ 273.27,82,31,Supplier C,"₹ 26,549",Sufficient Stock,Medium Moving,0.05%,89.85%,B
+P0009,Flour,Grocery,Madurai,136,₹ 195,₹ 250.56,62,18,Supplier B,"₹ 26,520",Sufficient Stock,Medium Moving,0.05%,89.90%,B
+P0441,Cleaner,Home Care,Coimbatore,66,₹ 400,₹ 514.20,149,13,Supplier D,"₹ 26,400",Sufficient Stock,Fast Moving,0.05%,89.95%,B
+P0257,Earphones,Electronics,Coimbatore,134,₹ 197,₹ 222.85,114,28,Supplier A,"₹ 26,398",Sufficient Stock,Fast Moving,0.05%,90.00%,B
+P0901,Jeans,Clothing,Madurai,175,₹ 150,₹ 196.39,76,19,Supplier A,"₹ 26,250",Sufficient Stock,Medium Moving,0.05%,90.06%,B
+P0333,Brush,Home Care,Madurai,108,₹ 243,₹ 296.24,26,11,Supplier D,"₹ 26,244",Sufficient Stock,Slow Moving,0.05%,90.11%,B
+P0856,T-Shirt,Clothing,Trichy,45,₹ 583,₹ 823.72,10,11,Supplier A,"₹ 26,235",Sufficient Stock,Slow Moving,0.05%,90.16%,B
+P0921,Tea,Grocery,Madurai,91,₹ 287,₹ 410.75,40,26,Supplier A,"₹ 26,117",Sufficient Stock,Slow Moving,0.05%,90.21%,B
+P0989,Soap,Home Care,Trichy,59,₹ 440,₹ 551.57,2,35,Supplier D,"₹ 25,960",Sufficient Stock,Slow Moving,0.05%,90.27%,B
+P0323,T-Shirt,Clothing,Coimbatore,117,₹ 221,₹ 302.39,29,25,Supplier C,"₹ 25,857",Sufficient Stock,Slow Moving,0.05%,90.32%,B
+P0141,Brush,Home Care,Trichy,190,₹ 136,₹ 173.99,16,21,Supplier A,"₹ 25,840",Sufficient Stock,Slow Moving,0.05%,90.37%,B
+P0511,T-Shirt,Clothing,Chennai,171,₹ 151,₹ 183.32,60,12,Supplier B,"₹ 25,821",Sufficient Stock,Medium Moving,0.05%,90.42%,B
+P0432,Coffee,Grocery,Chennai,165,₹ 155,₹ 184.37,44,29,Supplier C,"₹ 25,575",Sufficient Stock,Slow Moving,0.05%,90.47%,B
+P0360,Sugar,Grocery,Chennai,236,₹ 108,₹ 138.39,111,29,Supplier A,"₹ 25,488",Sufficient Stock,Fast Moving,0.05%,90.52%,B
+P0727,Brush,Home Care,Coimbatore,85,₹ 299,₹ 424.86,69,18,Supplier D,"₹ 25,415",Sufficient Stock,Medium Moving,0.05%,90.57%,B
+P0020,Toothpaste,Personal Care,Madurai,168,₹ 151,₹ 182.11,121,29,Supplier D,"₹ 25,368",Sufficient Stock,Fast Moving,0.05%,90.62%,B
+P0429,Rice,Grocery,Trichy,95,₹ 267,₹ 312.67,125,25,Supplier C,"₹ 25,365",Sufficient Stock,Fast Moving,0.05%,90.67%,B
+P0238,Jacket,Clothing,Coimbatore,49,₹ 515,₹ 681.47,63,17,Supplier C,"₹ 25,235",Sufficient Stock,Medium Moving,0.05%,90.72%,B
+P0364,Coffee,Grocery,Madurai,42,₹ 600,₹ 721.23,94,13,Supplier A,"₹ 25,200",Sufficient Stock,Medium Moving,0.05%,90.78%,B
+P0685,Jeans,Clothing,Madurai,210,₹ 120,₹ 141.85,132,11,Supplier D,"₹ 25,200",Sufficient Stock,Fast Moving,0.05%,90.83%,B
+P0572,Toothpaste,Personal Care,Coimbatore,44,₹ 571,₹ 702.35,72,26,Supplier D,"₹ 25,124",Sufficient Stock,Medium Moving,0.05%,90.88%,B
+P0589,Jacket,Clothing,Chennai,48,₹ 523,₹ 607.13,82,27,Supplier A,"₹ 25,104",Sufficient Stock,Medium Moving,0.05%,90.93%,B
+P0528,Earphones,Electronics,Madurai,228,₹ 110,₹ 123.46,146,18,Supplier B,"₹ 25,080",Sufficient Stock,Fast Moving,0.05%,90.98%,B
+P0920,Lotion,Personal Care,Trichy,203,₹ 123,₹ 150.24,106,16,Supplier A,"₹ 24,969",Sufficient Stock,Fast Moving,0.05%,91.03%,B
+P0348,Soap,Home Care,Chennai,98,₹ 254,₹ 289.89,22,21,Supplier C,"₹ 24,892",Sufficient Stock,Slow Moving,0.05%,91.08%,B
+P0938,Brush,Home Care,Coimbatore,187,₹ 133,₹ 160.12,15,26,Supplier C,"₹ 24,871",Sufficient Stock,Slow Moving,0.05%,91.13%,B
+P0723,Mop,Home Care,Madurai,60,₹ 412,₹ 487.95,112,33,Supplier C,"₹ 24,720",Sufficient Stock,Fast Moving,0.05%,91.17%,B
+P0244,Mouse,Electronics,Trichy,105,₹ 235,₹ 267.95,84,34,Supplier B,"₹ 24,675",Sufficient Stock,Medium Moving,0.05%,91.22%,B
+P0039,Shirt,Clothing,Madurai,190,₹ 129,₹ 155.95,141,29,Supplier B,"₹ 24,510",Sufficient Stock,Fast Moving,0.05%,91.27%,B
+P0525,Keyboard,Electronics,Madurai,131,₹ 187,₹ 216.94,71,15,Supplier C,"₹ 24,497",Sufficient Stock,Medium Moving,0.05%,91.32%,B
+P0659,Rice,Grocery,Coimbatore,180,₹ 136,₹ 154.24,115,32,Supplier D,"₹ 24,480",Sufficient Stock,Fast Moving,0.05%,91.37%,B
+P0720,T-Shirt,Clothing,Coimbatore,157,₹ 155,₹ 223.69,71,10,Supplier A,"₹ 24,335",Sufficient Stock,Medium Moving,0.05%,91.42%,B
+P0339,Mop,Home Care,Trichy,147,₹ 165,₹ 206.26,68,12,Supplier A,"₹ 24,255",Sufficient Stock,Medium Moving,0.05%,91.47%,B
+P0189,Jeans,Clothing,Trichy,140,₹ 173,₹ 197.99,135,19,Supplier B,"₹ 24,220",Sufficient Stock,Fast Moving,0.05%,91.52%,B
+P0078,Mop,Home Care,Chennai,82,₹ 294,₹ 356.20,62,24,Supplier B,"₹ 24,108",Sufficient Stock,Medium Moving,0.05%,91.56%,B
+P0627,USB Cable,Electronics,Chennai,121,₹ 199,₹ 262.53,146,18,Supplier A,"₹ 24,079",Sufficient Stock,Fast Moving,0.05%,91.61%,B
+P0561,Face Wash,Personal Care,Coimbatore,46,₹ 522,₹ 657.28,130,34,Supplier B,"₹ 24,012",Sufficient Stock,Fast Moving,0.05%,91.66%,B
+P0155,Jacket,Clothing,Madurai,226,₹ 106,₹ 123.27,13,29,Supplier A,"₹ 23,956",Sufficient Stock,Slow Moving,0.05%,91.71%,B
+P0743,Socks,Clothing,Madurai,226,₹ 106,₹ 122.53,112,16,Supplier A,"₹ 23,956",Sufficient Stock,Fast Moving,0.05%,91.76%,B
+P0015,Shampoo,Personal Care,Coimbatore,174,₹ 137,₹ 192.82,137,20,Supplier A,"₹ 23,838",Sufficient Stock,Fast Moving,0.05%,91.80%,B
+P0393,Comb,Personal Care,Trichy,144,₹ 165,₹ 217.28,48,15,Supplier D,"₹ 23,760",Sufficient Stock,Slow Moving,0.05%,91.85%,B
+P0849,Face Wash,Personal Care,Coimbatore,106,₹ 224,₹ 302.40,102,24,Supplier B,"₹ 23,744",Sufficient Stock,Fast Moving,0.05%,91.90%,B
+P0435,Comb,Personal Care,Trichy,76,₹ 309,₹ 347.79,27,18,Supplier C,"₹ 23,484",Sufficient Stock,Slow Moving,0.05%,91.95%,B
+P0822,Jacket,Clothing,Madurai,112,₹ 209,₹ 299.68,27,22,Supplier D,"₹ 23,408",Sufficient Stock,Slow Moving,0.05%,91.99%,B
+P0344,Soap,Home Care,Coimbatore,51,₹ 458,₹ 532.92,33,18,Supplier A,"₹ 23,358",Sufficient Stock,Slow Moving,0.05%,92.04%,B
+P0117,Coffee,Grocery,Trichy,194,₹ 120,₹ 139.99,25,19,Supplier A,"₹ 23,280",Sufficient Stock,Slow Moving,0.05%,92.09%,B
+P0699,Toothpaste,Personal Care,Trichy,40,₹ 581,₹ 654.45,123,16,Supplier D,"₹ 23,240",Sufficient Stock,Fast Moving,0.05%,92.13%,B
+P0157,Earphones,Electronics,Chennai,88,₹ 263,₹ 319.10,110,31,Supplier D,"₹ 23,144",Sufficient Stock,Fast Moving,0.05%,92.18%,B
+P0928,T-Shirt,Clothing,Coimbatore,43,₹ 537,₹ 670.70,21,34,Supplier D,"₹ 23,091",Sufficient Stock,Slow Moving,0.05%,92.22%,B
+P0593,Flour,Grocery,Coimbatore,46,₹ 501,₹ 714.88,49,10,Supplier A,"₹ 23,046",Sufficient Stock,Slow Moving,0.05%,92.27%,B
+P0154,Flour,Grocery,Trichy,96,₹ 240,₹ 296.73,107,21,Supplier C,"₹ 23,040",Sufficient Stock,Fast Moving,0.05%,92.32%,B
+P0599,Sugar,Grocery,Coimbatore,127,₹ 181,₹ 266.49,23,34,Supplier A,"₹ 22,987",Sufficient Stock,Slow Moving,0.05%,92.36%,B
+P0610,Charger,Electronics,Coimbatore,119,₹ 193,₹ 255.38,15,23,Supplier C,"₹ 22,967",Sufficient Stock,Slow Moving,0.05%,92.41%,B
+P0354,Charger,Electronics,Trichy,28,₹ 820,"₹ 1,111.29",61,12,Supplier A,"₹ 22,960",Sufficient Stock,Medium Moving,0.05%,92.45%,B
+P0702,Soap,Home Care,Coimbatore,175,₹ 131,₹ 170.00,97,31,Supplier A,"₹ 22,925",Sufficient Stock,Medium Moving,0.05%,92.50%,B
+P0833,Jacket,Clothing,Trichy,194,₹ 118,₹ 167.22,19,16,Supplier C,"₹ 22,892",Sufficient Stock,Slow Moving,0.05%,92.55%,B
+P0405,Shirt,Clothing,Chennai,66,₹ 346,₹ 427.91,26,22,Supplier B,"₹ 22,836",Sufficient Stock,Slow Moving,0.05%,92.59%,B
+P0612,Shampoo,Personal Care,Trichy,185,₹ 123,₹ 144.62,59,26,Supplier B,"₹ 22,755",Sufficient Stock,Medium Moving,0.05%,92.64%,B
+P0319,Tea,Grocery,Madurai,173,₹ 131,₹ 171.14,42,27,Supplier B,"₹ 22,663",Sufficient Stock,Slow Moving,0.05%,92.68%,B
+P0129,Face Wash,Personal Care,Chennai,202,₹ 112,₹ 135.05,101,13,Supplier D,"₹ 22,624",Sufficient Stock,Fast Moving,0.05%,92.73%,B
+P0522,Tea,Grocery,Coimbatore,180,₹ 125,₹ 179.24,133,18,Supplier B,"₹ 22,500",Sufficient Stock,Fast Moving,0.04%,92.77%,B
+P0308,Brush,Home Care,Coimbatore,83,₹ 268,₹ 382.33,96,22,Supplier C,"₹ 22,244",Sufficient Stock,Medium Moving,0.04%,92.82%,B
+P0516,Shirt,Clothing,Chennai,228,₹ 97,₹ 138.23,4,28,Supplier D,"₹ 22,116",Sufficient Stock,Slow Moving,0.04%,92.86%,B
+P0530,Lotion,Personal Care,Trichy,43,₹ 513,₹ 687.59,56,35,Supplier B,"₹ 22,059",Sufficient Stock,Medium Moving,0.04%,92.90%,B
+P0052,Socks,Clothing,Coimbatore,242,₹ 91,₹ 124.25,84,13,Supplier C,"₹ 22,022",Sufficient Stock,Medium Moving,0.04%,92.95%,B
+P0384,Mouse,Electronics,Trichy,31,₹ 709,₹ 794.26,10,28,Supplier D,"₹ 21,979",Sufficient Stock,Slow Moving,0.04%,92.99%,B
+P0205,Flour,Grocery,Trichy,135,₹ 160,₹ 196.12,93,18,Supplier B,"₹ 21,600",Sufficient Stock,Medium Moving,0.04%,93.04%,B
+P0688,USB Cable,Electronics,Coimbatore,49,₹ 440,₹ 577.68,73,34,Supplier D,"₹ 21,560",Sufficient Stock,Medium Moving,0.04%,93.08%,B
+P0262,Shampoo,Personal Care,Chennai,239,₹ 90,₹ 109.34,120,15,Supplier B,"₹ 21,510",Sufficient Stock,Fast Moving,0.04%,93.12%,B
+P0867,Tea,Grocery,Trichy,210,₹ 102,₹ 142.27,125,20,Supplier D,"₹ 21,420",Sufficient Stock,Fast Moving,0.04%,93.16%,B
+P0568,Soap,Home Care,Madurai,107,₹ 200,₹ 299.64,127,30,Supplier C,"₹ 21,400",Sufficient Stock,Fast Moving,0.04%,93.21%,B
+P0166,Mouse,Electronics,Madurai,65,₹ 329,₹ 441.18,50,34,Supplier A,"₹ 21,385",Sufficient Stock,Medium Moving,0.04%,93.25%,B
+P0033,Mouse,Electronics,Trichy,17,"₹ 1,248","₹ 1,432.65",60,28,Supplier B,"₹ 21,216",Low Stock,Medium Moving,0.04%,93.29%,B
+P0139,Jeans,Clothing,Madurai,138,₹ 153,₹ 175.03,64,10,Supplier B,"₹ 21,114",Sufficient Stock,Medium Moving,0.04%,93.33%,B
+P0846,Toothpaste,Personal Care,Coimbatore,67,₹ 314,₹ 470.53,12,22,Supplier B,"₹ 21,038",Sufficient Stock,Slow Moving,0.04%,93.38%,B
+P0999,Cleaner,Home Care,Madurai,52,₹ 404,₹ 577.90,102,10,Supplier C,"₹ 21,008",Sufficient Stock,Fast Moving,0.04%,93.42%,B
+P0016,Socks,Clothing,Coimbatore,116,₹ 181,₹ 269.46,0,34,Supplier B,"₹ 20,996",Sufficient Stock,Slow Moving,0.04%,93.46%,B
+P0013,Jeans,Clothing,Chennai,130,₹ 161,₹ 225.77,126,13,Supplier B,"₹ 20,930",Sufficient Stock,Fast Moving,0.04%,93.50%,B
+P0732,Sugar,Grocery,Chennai,75,₹ 279,₹ 378.19,119,18,Supplier D,"₹ 20,925",Sufficient Stock,Fast Moving,0.04%,93.54%,B
+P0035,Jeans,Clothing,Trichy,61,₹ 341,₹ 392.95,67,30,Supplier C,"₹ 20,801",Sufficient Stock,Medium Moving,0.04%,93.59%,B
+P0796,Flour,Grocery,Coimbatore,49,₹ 423,₹ 567.36,125,26,Supplier A,"₹ 20,727",Sufficient Stock,Fast Moving,0.04%,93.63%,B
+P0972,Brush,Home Care,Chennai,201,₹ 103,₹ 150.07,19,31,Supplier D,"₹ 20,703",Sufficient Stock,Slow Moving,0.04%,93.67%,B
+P0982,Shirt,Clothing,Chennai,49,₹ 421,₹ 611.31,85,35,Supplier A,"₹ 20,629",Sufficient Stock,Medium Moving,0.04%,93.71%,B
+P0164,Cleaner,Home Care,Madurai,56,₹ 367,₹ 414.91,85,30,Supplier A,"₹ 20,552",Sufficient Stock,Medium Moving,0.04%,93.75%,B
+P0604,Flour,Grocery,Coimbatore,115,₹ 178,₹ 234.36,75,24,Supplier A,"₹ 20,470",Sufficient Stock,Medium Moving,0.04%,93.79%,B
+P0044,Shirt,Clothing,Chennai,53,₹ 386,₹ 479.21,63,27,Supplier D,"₹ 20,458",Sufficient Stock,Medium Moving,0.04%,93.83%,B
+P0409,Comb,Personal Care,Coimbatore,39,₹ 522,₹ 575.00,13,12,Supplier C,"₹ 20,358",Sufficient Stock,Slow Moving,0.04%,93.87%,B
+P0903,T-Shirt,Clothing,Chennai,196,₹ 103,₹ 117.99,128,31,Supplier D,"₹ 20,188",Sufficient Stock,Fast Moving,0.04%,93.91%,B
+P0185,Socks,Clothing,Chennai,37,₹ 545,₹ 805.82,111,17,Supplier D,"₹ 20,165",Sufficient Stock,Fast Moving,0.04%,93.95%,B
+P0311,Detergent,Home Care,Madurai,61,₹ 330,₹ 457.41,64,35,Supplier D,"₹ 20,130",Sufficient Stock,Medium Moving,0.04%,93.99%,B
+P0804,Tea,Grocery,Madurai,45,₹ 447,₹ 496.79,125,34,Supplier C,"₹ 20,115",Sufficient Stock,Fast Moving,0.04%,94.03%,B
+P0675,Sugar,Grocery,Coimbatore,65,₹ 308,₹ 375.79,17,27,Supplier C,"₹ 20,020",Sufficient Stock,Slow Moving,0.04%,94.07%,B
+P0014,Charger,Electronics,Trichy,16,"₹ 1,251","₹ 1,674.28",98,24,Supplier C,"₹ 20,016",Low Stock,Medium Moving,0.04%,94.11%,B
+P0606,Flour,Grocery,Trichy,48,₹ 416,₹ 585.02,134,14,Supplier C,"₹ 19,968",Sufficient Stock,Fast Moving,0.04%,94.15%,B
+P0458,Rice,Grocery,Chennai,38,₹ 525,₹ 729.45,23,13,Supplier C,"₹ 19,950",Sufficient Stock,Slow Moving,0.04%,94.19%,B
+P0623,Lotion,Personal Care,Coimbatore,199,₹ 100,₹ 123.92,14,23,Supplier D,"₹ 19,900",Sufficient Stock,Slow Moving,0.04%,94.23%,B
+P0252,Sugar,Grocery,Madurai,122,₹ 163,₹ 179.75,82,22,Supplier B,"₹ 19,886",Sufficient Stock,Medium Moving,0.04%,94.27%,B
+P0012,USB Cable,Electronics,Coimbatore,63,₹ 315,₹ 440.62,143,23,Supplier D,"₹ 19,845",Sufficient Stock,Fast Moving,0.04%,94.31%,B
+P0786,Cleaner,Home Care,Madurai,33,₹ 600,₹ 849.42,78,17,Supplier D,"₹ 19,800",Sufficient Stock,Medium Moving,0.04%,94.35%,B
+P0029,Sugar,Grocery,Trichy,104,₹ 190,₹ 225.24,124,22,Supplier A,"₹ 19,760",Sufficient Stock,Fast Moving,0.04%,94.39%,B
+P0937,Mouse,Electronics,Coimbatore,227,₹ 87,₹ 104.10,138,34,Supplier C,"₹ 19,749",Sufficient Stock,Fast Moving,0.04%,94.43%,B
+P0332,Comb,Personal Care,Coimbatore,146,₹ 135,₹ 190.36,29,21,Supplier A,"₹ 19,710",Sufficient Stock,Slow Moving,0.04%,94.47%,B
+P0681,Comb,Personal Care,Coimbatore,47,₹ 418,₹ 577.72,29,20,Supplier A,"₹ 19,646",Sufficient Stock,Slow Moving,0.04%,94.51%,B
+P0412,Flour,Grocery,Trichy,47,₹ 416,₹ 519.07,94,24,Supplier A,"₹ 19,552",Sufficient Stock,Medium Moving,0.04%,94.55%,B
+P0375,Detergent,Home Care,Coimbatore,74,₹ 262,₹ 385.25,66,22,Supplier C,"₹ 19,388",Sufficient Stock,Medium Moving,0.04%,94.59%,B
+P0503,Coffee,Grocery,Chennai,136,₹ 141,₹ 197.74,1,28,Supplier A,"₹ 19,176",Sufficient Stock,Slow Moving,0.04%,94.63%,B
+P0837,Mop,Home Care,Trichy,145,₹ 132,₹ 170.33,125,15,Supplier A,"₹ 19,140",Sufficient Stock,Fast Moving,0.04%,94.66%,B
+P0274,Brush,Home Care,Madurai,34,₹ 562,₹ 675.52,99,20,Supplier A,"₹ 19,108",Sufficient Stock,Medium Moving,0.04%,94.70%,B
+P0113,Soap,Home Care,Chennai,128,₹ 149,₹ 216.00,84,24,Supplier A,"₹ 19,072",Sufficient Stock,Medium Moving,0.04%,94.74%,B
+P0245,Flour,Grocery,Trichy,104,₹ 181,₹ 246.20,121,34,Supplier C,"₹ 18,824",Sufficient Stock,Fast Moving,0.04%,94.78%,B
+P0024,Flour,Grocery,Madurai,71,₹ 263,₹ 346.03,124,33,Supplier D,"₹ 18,673",Sufficient Stock,Fast Moving,0.04%,94.82%,B
+P0001,Rice,Grocery,Madurai,62,₹ 301,₹ 419.77,57,31,Supplier A,"₹ 18,662",Sufficient Stock,Medium Moving,0.04%,94.85%,B
+P0046,Socks,Clothing,Chennai,68,₹ 274,₹ 343.33,40,11,Supplier D,"₹ 18,632",Sufficient Stock,Slow Moving,0.04%,94.89%,B
+P0538,Comb,Personal Care,Trichy,133,₹ 140,₹ 190.65,1,32,Supplier C,"₹ 18,620",Sufficient Stock,Slow Moving,0.04%,94.93%,B
+P0438,Soap,Home Care,Trichy,87,₹ 214,₹ 313.00,56,31,Supplier C,"₹ 18,618",Sufficient Stock,Medium Moving,0.04%,94.96%,B
+P0698,Jacket,Clothing,Trichy,202,₹ 92,₹ 115.95,77,23,Supplier B,"₹ 18,584",Sufficient Stock,Medium Moving,0.04%,95.00%,C
+P0246,T-Shirt,Clothing,Madurai,232,₹ 80,₹ 105.12,22,33,Supplier A,"₹ 18,560",Sufficient Stock,Slow Moving,0.04%,95.04%,C
+P0062,Lotion,Personal Care,Chennai,70,₹ 264,₹ 365.75,112,17,Supplier C,"₹ 18,480",Sufficient Stock,Fast Moving,0.04%,95.08%,C
+P0468,Detergent,Home Care,Coimbatore,192,₹ 96,₹ 114.85,125,18,Supplier A,"₹ 18,432",Sufficient Stock,Fast Moving,0.04%,95.11%,C
+P0325,Jacket,Clothing,Coimbatore,172,₹ 106,₹ 121.60,34,19,Supplier A,"₹ 18,232",Sufficient Stock,Slow Moving,0.04%,95.15%,C
+P0477,Mop,Home Care,Chennai,34,₹ 536,₹ 703.31,127,11,Supplier D,"₹ 18,224",Sufficient Stock,Fast Moving,0.04%,95.19%,C
+P0391,Sugar,Grocery,Chennai,68,₹ 266,₹ 373.89,136,17,Supplier D,"₹ 18,088",Sufficient Stock,Fast Moving,0.04%,95.22%,C
+P0071,Jeans,Clothing,Chennai,199,₹ 90,₹ 133.19,10,16,Supplier A,"₹ 17,910",Sufficient Stock,Slow Moving,0.04%,95.26%,C
+P0650,Mop,Home Care,Madurai,35,₹ 505,₹ 601.21,41,23,Supplier A,"₹ 17,675",Sufficient Stock,Slow Moving,0.04%,95.29%,C
+P0847,Shampoo,Personal Care,Coimbatore,151,₹ 117,₹ 131.85,86,35,Supplier D,"₹ 17,667",Sufficient Stock,Medium Moving,0.04%,95.33%,C
+P0495,T-Shirt,Clothing,Trichy,55,₹ 320,₹ 479.57,135,34,Supplier A,"₹ 17,600",Sufficient Stock,Fast Moving,0.04%,95.36%,C
+P0382,Rice,Grocery,Madurai,212,₹ 83,₹ 97.88,56,22,Supplier C,"₹ 17,596",Sufficient Stock,Medium Moving,0.04%,95.40%,C
+P0376,Socks,Clothing,Madurai,59,₹ 298,₹ 344.02,19,34,Supplier A,"₹ 17,582",Sufficient Stock,Slow Moving,0.04%,95.43%,C
+P0660,Comb,Personal Care,Trichy,96,₹ 183,₹ 204.51,140,15,Supplier C,"₹ 17,568",Sufficient Stock,Fast Moving,0.04%,95.47%,C
+P0171,Brush,Home Care,Madurai,82,₹ 212,₹ 314.41,121,24,Supplier A,"₹ 17,384",Sufficient Stock,Fast Moving,0.03%,95.50%,C
+P0878,Tea,Grocery,Madurai,60,₹ 288,₹ 359.38,115,31,Supplier D,"₹ 17,280",Sufficient Stock,Fast Moving,0.03%,95.54%,C
+P0649,Shirt,Clothing,Trichy,34,₹ 508,₹ 703.48,128,21,Supplier B,"₹ 17,272",Sufficient Stock,Fast Moving,0.03%,95.57%,C
+P0860,Charger,Electronics,Madurai,36,₹ 476,₹ 564.37,27,18,Supplier D,"₹ 17,136",Sufficient Stock,Slow Moving,0.03%,95.61%,C
+P0455,Comb,Personal Care,Chennai,107,₹ 160,₹ 194.09,26,35,Supplier A,"₹ 17,120",Sufficient Stock,Slow Moving,0.03%,95.64%,C
+P0879,Rice,Grocery,Trichy,34,₹ 500,₹ 687.37,82,32,Supplier D,"₹ 17,000",Sufficient Stock,Medium Moving,0.03%,95.67%,C
+P0173,Comb,Personal Care,Coimbatore,93,₹ 182,₹ 228.40,95,34,Supplier C,"₹ 16,926",Sufficient Stock,Medium Moving,0.03%,95.71%,C
+P0882,Earphones,Electronics,Coimbatore,148,₹ 114,₹ 133.15,45,25,Supplier C,"₹ 16,872",Sufficient Stock,Slow Moving,0.03%,95.74%,C
+P0939,Rice,Grocery,Chennai,114,₹ 147,₹ 188.35,76,17,Supplier B,"₹ 16,758",Sufficient Stock,Medium Moving,0.03%,95.78%,C
+P0814,USB Cable,Electronics,Madurai,190,₹ 88,₹ 101.33,30,32,Supplier B,"₹ 16,720",Sufficient Stock,Slow Moving,0.03%,95.81%,C
+P0919,Detergent,Home Care,Trichy,72,₹ 232,₹ 267.18,22,16,Supplier B,"₹ 16,704",Sufficient Stock,Slow Moving,0.03%,95.84%,C
+P0789,Jacket,Clothing,Coimbatore,112,₹ 149,₹ 174.90,66,27,Supplier A,"₹ 16,688",Sufficient Stock,Medium Moving,0.03%,95.88%,C
+P0369,Tea,Grocery,Coimbatore,74,₹ 225,₹ 314.06,144,17,Supplier D,"₹ 16,650",Sufficient Stock,Fast Moving,0.03%,95.91%,C
+P0854,Mouse,Electronics,Madurai,49,₹ 337,₹ 478.14,7,19,Supplier D,"₹ 16,513",Sufficient Stock,Slow Moving,0.03%,95.94%,C
+P0122,Socks,Clothing,Trichy,50,₹ 329,₹ 375.94,98,22,Supplier C,"₹ 16,450",Sufficient Stock,Medium Moving,0.03%,95.97%,C
+P0390,Tea,Grocery,Coimbatore,207,₹ 79,₹ 111.13,120,17,Supplier B,"₹ 16,353",Sufficient Stock,Fast Moving,0.03%,96.01%,C
+P0790,T-Shirt,Clothing,Madurai,95,₹ 171,₹ 224.60,114,13,Supplier A,"₹ 16,245",Sufficient Stock,Fast Moving,0.03%,96.04%,C
+P0648,Keyboard,Electronics,Madurai,195,₹ 83,₹ 111.10,68,17,Supplier A,"₹ 16,185",Sufficient Stock,Medium Moving,0.03%,96.07%,C
+P0170,T-Shirt,Clothing,Trichy,165,₹ 98,₹ 125.94,23,27,Supplier A,"₹ 16,170",Sufficient Stock,Slow Moving,0.03%,96.10%,C
+P0106,Sugar,Grocery,Madurai,118,₹ 136,₹ 176.71,30,32,Supplier C,"₹ 16,048",Sufficient Stock,Slow Moving,0.03%,96.14%,C
+P0810,T-Shirt,Clothing,Coimbatore,136,₹ 118,₹ 168.66,148,10,Supplier B,"₹ 16,048",Sufficient Stock,Fast Moving,0.03%,96.17%,C
+P0579,Cleaner,Home Care,Trichy,63,₹ 254,₹ 343.05,72,14,Supplier B,"₹ 16,002",Sufficient Stock,Medium Moving,0.03%,96.20%,C
+P0608,Sugar,Grocery,Chennai,124,₹ 129,₹ 143.54,49,30,Supplier D,"₹ 15,996",Sufficient Stock,Slow Moving,0.03%,96.23%,C
+P0467,Cleaner,Home Care,Chennai,38,₹ 414,₹ 457.33,142,15,Supplier D,"₹ 15,732",Sufficient Stock,Fast Moving,0.03%,96.26%,C
+P0275,Cleaner,Home Care,Chennai,137,₹ 114,₹ 137.64,48,31,Supplier A,"₹ 15,618",Sufficient Stock,Slow Moving,0.03%,96.29%,C
+P0448,Rice,Grocery,Coimbatore,57,₹ 274,₹ 315.53,88,22,Supplier C,"₹ 15,618",Sufficient Stock,Medium Moving,0.03%,96.33%,C
+P0436,T-Shirt,Clothing,Madurai,48,₹ 325,₹ 474.46,38,35,Supplier D,"₹ 15,600",Sufficient Stock,Slow Moving,0.03%,96.36%,C
+P0402,Soap,Home Care,Chennai,53,₹ 291,₹ 360.90,63,35,Supplier A,"₹ 15,423",Sufficient Stock,Medium Moving,0.03%,96.39%,C
+P0355,T-Shirt,Clothing,Trichy,99,₹ 155,₹ 193.16,145,31,Supplier B,"₹ 15,345",Sufficient Stock,Fast Moving,0.03%,96.42%,C
+P0316,Comb,Personal Care,Trichy,88,₹ 174,₹ 198.68,6,23,Supplier A,"₹ 15,312",Sufficient Stock,Slow Moving,0.03%,96.45%,C
+P0815,USB Cable,Electronics,Chennai,53,₹ 286,₹ 363.20,33,34,Supplier A,"₹ 15,158",Sufficient Stock,Slow Moving,0.03%,96.48%,C
+P0374,Flour,Grocery,Trichy,129,₹ 117,₹ 132.20,34,28,Supplier A,"₹ 15,093",Sufficient Stock,Slow Moving,0.03%,96.51%,C
+P0373,Shirt,Clothing,Trichy,235,₹ 64,₹ 88.34,59,21,Supplier D,"₹ 15,040",Sufficient Stock,Medium Moving,0.03%,96.54%,C
+P0554,Shampoo,Personal Care,Chennai,29,₹ 513,₹ 642.82,66,35,Supplier B,"₹ 14,877",Low Stock,Medium Moving,0.03%,96.57%,C
+P0782,Coffee,Grocery,Chennai,73,₹ 203,₹ 236.68,19,13,Supplier B,"₹ 14,819",Sufficient Stock,Slow Moving,0.03%,96.60%,C
+P0175,Jacket,Clothing,Madurai,85,₹ 173,₹ 253.74,20,19,Supplier D,"₹ 14,705",Sufficient Stock,Slow Moving,0.03%,96.63%,C
+P0453,Rice,Grocery,Trichy,106,₹ 138,₹ 158.62,113,18,Supplier D,"₹ 14,628",Sufficient Stock,Fast Moving,0.03%,96.66%,C
+P0022,Brush,Home Care,Madurai,30,₹ 482,₹ 542.54,63,10,Supplier B,"₹ 14,460",Sufficient Stock,Medium Moving,0.03%,96.69%,C
+P0504,Tea,Grocery,Coimbatore,27,₹ 534,₹ 716.96,74,19,Supplier D,"₹ 14,418",Sufficient Stock,Medium Moving,0.03%,96.72%,C
+P0366,Keyboard,Electronics,Madurai,141,₹ 102,₹ 125.33,107,23,Supplier C,"₹ 14,382",Sufficient Stock,Fast Moving,0.03%,96.74%,C
+P0625,Comb,Personal Care,Madurai,83,₹ 173,₹ 200.90,128,31,Supplier D,"₹ 14,359",Sufficient Stock,Fast Moving,0.03%,96.77%,C
+P0220,T-Shirt,Clothing,Chennai,33,₹ 428,₹ 525.43,94,24,Supplier A,"₹ 14,124",Sufficient Stock,Medium Moving,0.03%,96.80%,C
+P0162,Cleaner,Home Care,Coimbatore,103,₹ 137,₹ 160.12,5,29,Supplier D,"₹ 14,111",Sufficient Stock,Slow Moving,0.03%,96.83%,C
+P0958,Flour,Grocery,Madurai,73,₹ 192,₹ 230.83,36,12,Supplier B,"₹ 14,016",Sufficient Stock,Slow Moving,0.03%,96.86%,C
+P0925,Shampoo,Personal Care,Chennai,26,₹ 539,₹ 780.66,42,21,Supplier B,"₹ 14,014",Sufficient Stock,Slow Moving,0.03%,96.89%,C
+P0051,Brush,Home Care,Trichy,65,₹ 214,₹ 235.54,11,35,Supplier B,"₹ 13,910",Sufficient Stock,Slow Moving,0.03%,96.91%,C
+P0214,Toothpaste,Personal Care,Coimbatore,42,₹ 331,₹ 487.86,41,17,Supplier C,"₹ 13,902",Sufficient Stock,Slow Moving,0.03%,96.94%,C
+P0462,Jeans,Clothing,Trichy,102,₹ 136,₹ 164.39,102,22,Supplier D,"₹ 13,872",Sufficient Stock,Fast Moving,0.03%,96.97%,C
+P0267,Shampoo,Personal Care,Chennai,52,₹ 266,₹ 355.80,17,24,Supplier A,"₹ 13,832",Sufficient Stock,Slow Moving,0.03%,97.00%,C
+P0835,Coffee,Grocery,Coimbatore,98,₹ 141,₹ 203.20,115,24,Supplier D,"₹ 13,818",Sufficient Stock,Fast Moving,0.03%,97.02%,C
+P0682,Socks,Clothing,Coimbatore,127,₹ 108,₹ 138.32,60,19,Supplier B,"₹ 13,716",Sufficient Stock,Medium Moving,0.03%,97.05%,C
+P0097,Soap,Home Care,Coimbatore,227,₹ 60,₹ 80.49,110,10,Supplier A,"₹ 13,620",Sufficient Stock,Fast Moving,0.03%,97.08%,C
+P0294,Soap,Home Care,Madurai,41,₹ 326,₹ 432.50,144,22,Supplier C,"₹ 13,366",Sufficient Stock,Fast Moving,0.03%,97.10%,C
+P0922,Tea,Grocery,Chennai,29,₹ 460,₹ 609.40,58,25,Supplier C,"₹ 13,340",Sufficient Stock,Medium Moving,0.03%,97.13%,C
+P0318,Socks,Clothing,Coimbatore,112,₹ 119,₹ 134.10,115,11,Supplier A,"₹ 13,328",Sufficient Stock,Fast Moving,0.03%,97.16%,C
+P0395,Toothpaste,Personal Care,Coimbatore,87,₹ 153,₹ 171.94,45,14,Supplier B,"₹ 13,311",Sufficient Stock,Slow Moving,0.03%,97.18%,C
+P0291,Sugar,Grocery,Coimbatore,127,₹ 104,₹ 137.94,111,13,Supplier A,"₹ 13,208",Sufficient Stock,Fast Moving,0.03%,97.21%,C
+P0923,T-Shirt,Clothing,Coimbatore,197,₹ 67,₹ 97.72,142,32,Supplier A,"₹ 13,199",Sufficient Stock,Fast Moving,0.03%,97.24%,C
+P0844,Shampoo,Personal Care,Coimbatore,25,₹ 520,₹ 675.32,52,35,Supplier C,"₹ 13,000",Low Stock,Medium Moving,0.03%,97.26%,C
+P0840,Socks,Clothing,Coimbatore,109,₹ 119,₹ 150.51,88,11,Supplier B,"₹ 12,971",Sufficient Stock,Medium Moving,0.03%,97.29%,C
+P0536,Cleaner,Home Care,Coimbatore,108,₹ 120,₹ 154.90,34,17,Supplier A,"₹ 12,960",Sufficient Stock,Slow Moving,0.03%,97.32%,C
+P0026,Mop,Home Care,Chennai,172,₹ 75,₹ 94.58,25,20,Supplier A,"₹ 12,900",Sufficient Stock,Slow Moving,0.03%,97.34%,C
+P0295,Detergent,Home Care,Chennai,128,₹ 100,₹ 113.91,88,17,Supplier A,"₹ 12,800",Sufficient Stock,Medium Moving,0.03%,97.37%,C
+P0358,Comb,Personal Care,Coimbatore,71,₹ 176,₹ 199.16,21,16,Supplier B,"₹ 12,496",Sufficient Stock,Slow Moving,0.02%,97.39%,C
+P0960,Soap,Home Care,Coimbatore,36,₹ 347,₹ 417.50,105,13,Supplier A,"₹ 12,492",Sufficient Stock,Fast Moving,0.02%,97.42%,C
+P0266,Cleaner,Home Care,Chennai,70,₹ 178,₹ 198.09,48,31,Supplier D,"₹ 12,460",Sufficient Stock,Slow Moving,0.02%,97.44%,C
+P0639,Socks,Clothing,Madurai,22,₹ 564,₹ 733.35,47,24,Supplier A,"₹ 12,408",Low Stock,Slow Moving,0.02%,97.47%,C
+P0626,Brush,Home Care,Trichy,23,₹ 536,₹ 651.73,56,22,Supplier B,"₹ 12,328",Sufficient Stock,Medium Moving,0.02%,97.49%,C
+P0334,T-Shirt,Clothing,Madurai,112,₹ 109,₹ 129.05,30,33,Supplier C,"₹ 12,208",Sufficient Stock,Slow Moving,0.02%,97.52%,C
+P0531,Comb,Personal Care,Trichy,42,₹ 290,₹ 388.20,87,12,Supplier B,"₹ 12,180",Sufficient Stock,Medium Moving,0.02%,97.54%,C
+P0380,Brush,Home Care,Coimbatore,173,₹ 70,₹ 99.96,76,15,Supplier A,"₹ 12,110",Sufficient Stock,Medium Moving,0.02%,97.56%,C
+P0367,Shirt,Clothing,Chennai,30,₹ 401,₹ 469.87,128,35,Supplier A,"₹ 12,030",Low Stock,Fast Moving,0.02%,97.59%,C
+P0392,Jeans,Clothing,Coimbatore,60,₹ 200,₹ 293.12,81,10,Supplier C,"₹ 12,000",Sufficient Stock,Medium Moving,0.02%,97.61%,C
+P0869,Soap,Home Care,Trichy,164,₹ 73,₹ 103.40,47,14,Supplier A,"₹ 11,972",Sufficient Stock,Slow Moving,0.02%,97.64%,C
+P0259,Sugar,Grocery,Trichy,23,₹ 520,₹ 740.21,130,24,Supplier B,"₹ 11,960",Low Stock,Fast Moving,0.02%,97.66%,C
+P0475,Detergent,Home Care,Madurai,27,₹ 439,₹ 515.83,65,22,Supplier B,"₹ 11,853",Sufficient Stock,Medium Moving,0.02%,97.68%,C
+P0900,Brush,Home Care,Trichy,21,₹ 557,₹ 710.14,74,35,Supplier D,"₹ 11,697",Low Stock,Medium Moving,0.02%,97.71%,C
+P0832,Coffee,Grocery,Trichy,248,₹ 47,₹ 63.07,45,20,Supplier B,"₹ 11,656",Sufficient Stock,Slow Moving,0.02%,97.73%,C
+P0742,Keyboard,Electronics,Madurai,10,"₹ 1,165","₹ 1,420.77",98,22,Supplier A,"₹ 11,650",Low Stock,Medium Moving,0.02%,97.75%,C
+P0428,Mouse,Electronics,Madurai,12,₹ 964,"₹ 1,166.05",92,24,Supplier D,"₹ 11,568",Low Stock,Medium Moving,0.02%,97.78%,C
+P0063,T-Shirt,Clothing,Madurai,20,₹ 573,₹ 683.31,35,32,Supplier B,"₹ 11,460",Low Stock,Slow Moving,0.02%,97.80%,C
+P0401,USB Cable,Electronics,Coimbatore,60,₹ 189,₹ 220.59,88,12,Supplier C,"₹ 11,340",Sufficient Stock,Medium Moving,0.02%,97.82%,C
+P0872,Jeans,Clothing,Madurai,106,₹ 106,₹ 133.28,94,22,Supplier B,"₹ 11,236",Sufficient Stock,Medium Moving,0.02%,97.84%,C
+P0442,Flour,Grocery,Chennai,120,₹ 92,₹ 133.12,49,22,Supplier C,"₹ 11,040",Sufficient Stock,Slow Moving,0.02%,97.87%,C
+P0909,Mouse,Electronics,Chennai,178,₹ 62,₹ 73.39,48,30,Supplier B,"₹ 11,036",Sufficient Stock,Slow Moving,0.02%,97.89%,C
+P0729,Rice,Grocery,Chennai,25,₹ 441,₹ 606.02,134,21,Supplier B,"₹ 11,025",Sufficient Stock,Fast Moving,0.02%,97.91%,C
+P0200,Coffee,Grocery,Coimbatore,110,₹ 100,₹ 122.85,46,12,Supplier C,"₹ 11,000",Sufficient Stock,Slow Moving,0.02%,97.93%,C
+P0059,Coffee,Grocery,Trichy,45,₹ 244,₹ 273.30,132,17,Supplier A,"₹ 10,980",Sufficient Stock,Fast Moving,0.02%,97.95%,C
+P0092,Shirt,Clothing,Chennai,61,₹ 180,₹ 209.27,44,23,Supplier D,"₹ 10,980",Sufficient Stock,Slow Moving,0.02%,97.98%,C
+P0773,Brush,Home Care,Trichy,249,₹ 44,₹ 61.98,116,32,Supplier D,"₹ 10,956",Sufficient Stock,Fast Moving,0.02%,98.00%,C
+P0876,Sugar,Grocery,Coimbatore,48,₹ 228,₹ 318.88,68,22,Supplier B,"₹ 10,944",Sufficient Stock,Medium Moving,0.02%,98.02%,C
+P0707,Flour,Grocery,Chennai,28,₹ 387,₹ 462.12,72,32,Supplier D,"₹ 10,836",Low Stock,Medium Moving,0.02%,98.04%,C
+P0005,Coffee,Grocery,Coimbatore,91,₹ 119,₹ 169.32,88,33,Supplier D,"₹ 10,829",Sufficient Stock,Medium Moving,0.02%,98.06%,C
+P0518,Detergent,Home Care,Chennai,34,₹ 317,₹ 399.01,118,26,Supplier A,"₹ 10,778",Sufficient Stock,Fast Moving,0.02%,98.08%,C
+P0545,Flour,Grocery,Trichy,185,₹ 58,₹ 78.04,98,26,Supplier C,"₹ 10,730",Sufficient Stock,Medium Moving,0.02%,98.11%,C
+P0990,Comb,Personal Care,Trichy,86,₹ 123,₹ 160.75,6,28,Supplier B,"₹ 10,578",Sufficient Stock,Slow Moving,0.02%,98.13%,C
+P0470,Brush,Home Care,Trichy,22,₹ 478,₹ 586.23,127,25,Supplier A,"₹ 10,516",Low Stock,Fast Moving,0.02%,98.15%,C
+P0208,Detergent,Home Care,Coimbatore,22,₹ 475,₹ 657.31,81,27,Supplier C,"₹ 10,450",Low Stock,Medium Moving,0.02%,98.17%,C
+P0898,Jacket,Clothing,Coimbatore,23,₹ 453,₹ 609.53,108,23,Supplier D,"₹ 10,419",Low Stock,Fast Moving,0.02%,98.19%,C
+P0193,Mop,Home Care,Coimbatore,162,₹ 64,₹ 76.89,99,10,Supplier C,"₹ 10,368",Sufficient Stock,Medium Moving,0.02%,98.21%,C
+P0399,Cleaner,Home Care,Chennai,32,₹ 321,₹ 474.92,45,28,Supplier D,"₹ 10,272",Sufficient Stock,Slow Moving,0.02%,98.23%,C
+P0533,Earphones,Electronics,Chennai,45,₹ 227,₹ 329.40,121,27,Supplier A,"₹ 10,215",Sufficient Stock,Fast Moving,0.02%,98.25%,C
+P0404,Jacket,Clothing,Madurai,25,₹ 404,₹ 470.69,122,12,Supplier A,"₹ 10,100",Sufficient Stock,Fast Moving,0.02%,98.27%,C
+P0426,Face Wash,Personal Care,Chennai,131,₹ 77,₹ 94.28,40,26,Supplier D,"₹ 10,087",Sufficient Stock,Slow Moving,0.02%,98.29%,C
+P0301,Rice,Grocery,Chennai,90,₹ 111,₹ 148.60,141,35,Supplier C,"₹ 9,990",Sufficient Stock,Fast Moving,0.02%,98.31%,C
+P0750,Jeans,Clothing,Coimbatore,151,₹ 66,₹ 74.27,44,18,Supplier B,"₹ 9,966",Sufficient Stock,Slow Moving,0.02%,98.33%,C
+P0494,Comb,Personal Care,Madurai,23,₹ 433,₹ 629.30,89,31,Supplier C,"₹ 9,959",Low Stock,Medium Moving,0.02%,98.35%,C
+P0718,Jeans,Clothing,Coimbatore,177,₹ 56,₹ 62.98,77,25,Supplier B,"₹ 9,912",Sufficient Stock,Medium Moving,0.02%,98.37%,C
+P0406,Flour,Grocery,Chennai,86,₹ 115,₹ 146.34,123,30,Supplier B,"₹ 9,890",Sufficient Stock,Fast Moving,0.02%,98.39%,C
+P0476,Detergent,Home Care,Chennai,27,₹ 366,₹ 538.26,106,31,Supplier A,"₹ 9,882",Low Stock,Fast Moving,0.02%,98.41%,C
+P0345,T-Shirt,Clothing,Chennai,95,₹ 104,₹ 130.89,42,19,Supplier B,"₹ 9,880",Sufficient Stock,Slow Moving,0.02%,98.43%,C
+P0577,Shirt,Clothing,Chennai,42,₹ 235,₹ 267.48,101,25,Supplier A,"₹ 9,870",Sufficient Stock,Fast Moving,0.02%,98.45%,C
+P0221,Socks,Clothing,Chennai,36,₹ 273,₹ 331.99,24,22,Supplier D,"₹ 9,828",Sufficient Stock,Slow Moving,0.02%,98.47%,C
+P0607,Socks,Clothing,Chennai,28,₹ 349,₹ 390.01,24,14,Supplier B,"₹ 9,772",Sufficient Stock,Slow Moving,0.02%,98.49%,C
+P0861,Cleaner,Home Care,Coimbatore,125,₹ 77,₹ 106.25,136,13,Supplier C,"₹ 9,625",Sufficient Stock,Fast Moving,0.02%,98.51%,C
+P0895,Rice,Grocery,Trichy,41,₹ 233,₹ 282.86,99,34,Supplier B,"₹ 9,553",Sufficient Stock,Medium Moving,0.02%,98.53%,C
+P0034,Comb,Personal Care,Trichy,158,₹ 60,₹ 81.78,20,28,Supplier C,"₹ 9,480",Sufficient Stock,Slow Moving,0.02%,98.55%,C
+P0894,Comb,Personal Care,Coimbatore,23,₹ 410,₹ 480.19,102,34,Supplier D,"₹ 9,430",Low Stock,Fast Moving,0.02%,98.57%,C
+P0449,Mouse,Electronics,Trichy,76,₹ 123,₹ 171.11,74,29,Supplier C,"₹ 9,348",Sufficient Stock,Medium Moving,0.02%,98.58%,C
+P0596,Comb,Personal Care,Coimbatore,64,₹ 145,₹ 171.03,123,11,Supplier B,"₹ 9,280",Sufficient Stock,Fast Moving,0.02%,98.60%,C
+P0765,Jeans,Clothing,Chennai,177,₹ 52,₹ 63.04,145,13,Supplier D,"₹ 9,204",Sufficient Stock,Fast Moving,0.02%,98.62%,C
+P0904,Keyboard,Electronics,Trichy,11,₹ 834,"₹ 1,209.89",21,19,Supplier C,"₹ 9,174",Low Stock,Slow Moving,0.02%,98.64%,C
+P0883,Detergent,Home Care,Trichy,81,₹ 111,₹ 128.40,135,13,Supplier C,"₹ 8,991",Sufficient Stock,Fast Moving,0.02%,98.66%,C
+P0695,Detergent,Home Care,Coimbatore,36,₹ 249,₹ 312.95,66,32,Supplier C,"₹ 8,964",Sufficient Stock,Medium Moving,0.02%,98.68%,C
+P0363,Cleaner,Home Care,Chennai,16,₹ 556,₹ 721.94,67,26,Supplier C,"₹ 8,896",Low Stock,Medium Moving,0.02%,98.69%,C
+P0912,Mop,Home Care,Madurai,220,₹ 40,₹ 47.22,115,28,Supplier D,"₹ 8,800",Sufficient Stock,Fast Moving,0.02%,98.71%,C
+P0065,Brush,Home Care,Trichy,219,₹ 40,₹ 51.63,147,21,Supplier C,"₹ 8,760",Sufficient Stock,Fast Moving,0.02%,98.73%,C
+P0631,Jacket,Clothing,Madurai,197,₹ 44,₹ 65.78,78,29,Supplier D,"₹ 8,668",Sufficient Stock,Medium Moving,0.02%,98.75%,C
+P0902,Shampoo,Personal Care,Trichy,131,₹ 66,₹ 83.50,27,24,Supplier C,"₹ 8,646",Sufficient Stock,Slow Moving,0.02%,98.76%,C
+P0082,Soap,Home Care,Trichy,75,₹ 115,₹ 158.32,56,19,Supplier C,"₹ 8,625",Sufficient Stock,Medium Moving,0.02%,98.78%,C
+P0119,Toothpaste,Personal Care,Trichy,44,₹ 194,₹ 261.49,20,17,Supplier D,"₹ 8,536",Sufficient Stock,Slow Moving,0.02%,98.80%,C
+P0289,T-Shirt,Clothing,Trichy,20,₹ 426,₹ 546.81,95,17,Supplier B,"₹ 8,520",Sufficient Stock,Medium Moving,0.02%,98.81%,C
+P0072,Toothpaste,Personal Care,Chennai,32,₹ 264,₹ 349.96,121,16,Supplier D,"₹ 8,448",Sufficient Stock,Fast Moving,0.02%,98.83%,C
+P0427,Earphones,Electronics,Madurai,7,"₹ 1,194","₹ 1,731.39",44,16,Supplier A,"₹ 8,358",Low Stock,Slow Moving,0.02%,98.85%,C
+P0136,Face Wash,Personal Care,Madurai,101,₹ 82,₹ 121.96,70,24,Supplier A,"₹ 8,282",Sufficient Stock,Medium Moving,0.02%,98.86%,C
+P0667,Coffee,Grocery,Madurai,41,₹ 202,₹ 300.28,72,33,Supplier C,"₹ 8,282",Sufficient Stock,Medium Moving,0.02%,98.88%,C
+P0057,Jeans,Clothing,Chennai,37,₹ 223,₹ 267.14,6,25,Supplier A,"₹ 8,251",Sufficient Stock,Slow Moving,0.02%,98.90%,C
+P0893,Jacket,Clothing,Coimbatore,54,₹ 152,₹ 186.85,12,11,Supplier A,"₹ 8,208",Sufficient Stock,Slow Moving,0.02%,98.91%,C
+P0006,Shampoo,Personal Care,Coimbatore,20,₹ 407,₹ 582.73,141,29,Supplier C,"₹ 8,140",Low Stock,Fast Moving,0.02%,98.93%,C
+P0517,Toothpaste,Personal Care,Trichy,141,₹ 57,₹ 77.61,66,14,Supplier C,"₹ 8,037",Sufficient Stock,Medium Moving,0.02%,98.95%,C
+P0168,Jeans,Clothing,Trichy,17,₹ 470,₹ 635.70,120,35,Supplier C,"₹ 7,990",Low Stock,Fast Moving,0.02%,98.96%,C
+P0437,Jeans,Clothing,Coimbatore,167,₹ 46,₹ 55.37,127,23,Supplier D,"₹ 7,682",Sufficient Stock,Fast Moving,0.02%,98.98%,C
+P0084,T-Shirt,Clothing,Coimbatore,30,₹ 256,₹ 293.84,49,27,Supplier B,"₹ 7,680",Sufficient Stock,Slow Moving,0.02%,98.99%,C
+P0210,Charger,Electronics,Coimbatore,92,₹ 83,₹ 106.82,141,27,Supplier B,"₹ 7,636",Sufficient Stock,Fast Moving,0.02%,99.01%,C
+P0216,Toothpaste,Personal Care,Chennai,43,₹ 177,₹ 253.13,86,10,Supplier A,"₹ 7,611",Sufficient Stock,Medium Moving,0.02%,99.02%,C
+P0988,Tea,Grocery,Chennai,16,₹ 462,₹ 611.55,26,19,Supplier D,"₹ 7,392",Low Stock,Slow Moving,0.01%,99.04%,C
+P0858,Detergent,Home Care,Chennai,28,₹ 261,₹ 341.59,146,28,Supplier C,"₹ 7,308",Low Stock,Fast Moving,0.01%,99.05%,C
+P0598,Detergent,Home Care,Trichy,248,₹ 29,₹ 39.89,10,14,Supplier C,"₹ 7,192",Sufficient Stock,Slow Moving,0.01%,99.07%,C
+P0689,Tea,Grocery,Chennai,40,₹ 172,₹ 190.25,70,29,Supplier A,"₹ 6,880",Sufficient Stock,Medium Moving,0.01%,99.08%,C
+P0211,Shampoo,Personal Care,Trichy,79,₹ 87,₹ 113.99,101,34,Supplier D,"₹ 6,873",Sufficient Stock,Fast Moving,0.01%,99.09%,C
+P0226,Cleaner,Home Care,Madurai,102,₹ 66,₹ 82.17,13,19,Supplier A,"₹ 6,732",Sufficient Stock,Slow Moving,0.01%,99.11%,C
+P0763,Brush,Home Care,Madurai,13,₹ 516,₹ 612.22,111,29,Supplier D,"₹ 6,708",Low Stock,Fast Moving,0.01%,99.12%,C
+P0962,Tea,Grocery,Trichy,81,₹ 82,₹ 92.35,118,10,Supplier D,"₹ 6,642",Sufficient Stock,Fast Moving,0.01%,99.13%,C
+P0114,Lotion,Personal Care,Trichy,184,₹ 35,₹ 50.69,36,14,Supplier A,"₹ 6,440",Sufficient Stock,Slow Moving,0.01%,99.15%,C
+P0420,Coffee,Grocery,Chennai,37,₹ 173,₹ 254.31,145,28,Supplier A,"₹ 6,401",Sufficient Stock,Fast Moving,0.01%,99.16%,C
+P0215,Face Wash,Personal Care,Coimbatore,64,₹ 100,₹ 115.01,50,19,Supplier A,"₹ 6,400",Sufficient Stock,Medium Moving,0.01%,99.17%,C
+P0250,Jeans,Clothing,Coimbatore,188,₹ 34,₹ 45.12,86,34,Supplier B,"₹ 6,392",Sufficient Stock,Medium Moving,0.01%,99.19%,C
+P0875,Shampoo,Personal Care,Trichy,183,₹ 34,₹ 47.92,134,24,Supplier D,"₹ 6,222",Sufficient Stock,Fast Moving,0.01%,99.20%,C
+P0505,Mop,Home Care,Madurai,121,₹ 51,₹ 58.88,40,22,Supplier C,"₹ 6,171",Sufficient Stock,Slow Moving,0.01%,99.21%,C
+P0636,Brush,Home Care,Madurai,11,₹ 559,₹ 628.34,65,16,Supplier C,"₹ 6,149",Low Stock,Medium Moving,0.01%,99.22%,C
+P0443,Soap,Home Care,Coimbatore,35,₹ 174,₹ 219.88,51,28,Supplier D,"₹ 6,090",Sufficient Stock,Medium Moving,0.01%,99.23%,C
+P0225,Jacket,Clothing,Trichy,216,₹ 28,₹ 32.30,27,18,Supplier C,"₹ 6,048",Sufficient Stock,Slow Moving,0.01%,99.25%,C
+P0286,Lotion,Personal Care,Trichy,15,₹ 402,₹ 444.73,123,27,Supplier D,"₹ 6,030",Low Stock,Fast Moving,0.01%,99.26%,C
+P0948,Soap,Home Care,Trichy,36,₹ 166,₹ 185.83,150,19,Supplier C,"₹ 5,976",Sufficient Stock,Fast Moving,0.01%,99.27%,C
+P0321,Charger,Electronics,Trichy,7,₹ 840,"₹ 1,122.98",50,22,Supplier A,"₹ 5,880",Low Stock,Medium Moving,0.01%,99.28%,C
+P0646,Toothpaste,Personal Care,Chennai,17,₹ 345,₹ 404.91,142,14,Supplier A,"₹ 5,865",Sufficient Stock,Fast Moving,0.01%,99.29%,C
+P0174,Shampoo,Personal Care,Chennai,16,₹ 362,₹ 478.99,84,22,Supplier C,"₹ 5,792",Low Stock,Medium Moving,0.01%,99.31%,C
+P0095,USB Cable,Electronics,Madurai,18,₹ 321,₹ 454.87,15,29,Supplier C,"₹ 5,778",Low Stock,Slow Moving,0.01%,99.32%,C
+P0118,Tea,Grocery,Coimbatore,75,₹ 77,₹ 97.97,91,17,Supplier D,"₹ 5,775",Sufficient Stock,Medium Moving,0.01%,99.33%,C
+P0186,Shirt,Clothing,Coimbatore,13,₹ 444,₹ 530.27,101,12,Supplier C,"₹ 5,772",Sufficient Stock,Fast Moving,0.01%,99.34%,C
+P0515,Brush,Home Care,Coimbatore,44,₹ 131,₹ 189.10,20,14,Supplier B,"₹ 5,764",Sufficient Stock,Slow Moving,0.01%,99.35%,C
+P0683,Face Wash,Personal Care,Chennai,28,₹ 199,₹ 280.81,95,12,Supplier D,"₹ 5,572",Sufficient Stock,Medium Moving,0.01%,99.36%,C
+P0452,Tea,Grocery,Chennai,96,₹ 58,₹ 77.58,65,11,Supplier A,"₹ 5,568",Sufficient Stock,Medium Moving,0.01%,99.37%,C
+P0356,Soap,Home Care,Chennai,150,₹ 37,₹ 44.58,17,11,Supplier A,"₹ 5,550",Sufficient Stock,Slow Moving,0.01%,99.39%,C
+P0410,Lotion,Personal Care,Madurai,24,₹ 224,₹ 261.71,6,19,Supplier A,"₹ 5,376",Sufficient Stock,Slow Moving,0.01%,99.40%,C
+P0614,Mop,Home Care,Trichy,42,₹ 126,₹ 164.04,46,31,Supplier B,"₹ 5,292",Sufficient Stock,Slow Moving,0.01%,99.41%,C
+P0947,Flour,Grocery,Coimbatore,30,₹ 176,₹ 263.37,95,19,Supplier C,"₹ 5,280",Sufficient Stock,Medium Moving,0.01%,99.42%,C
+P0632,Toothpaste,Personal Care,Madurai,11,₹ 471,₹ 647.22,59,14,Supplier A,"₹ 5,181",Low Stock,Medium Moving,0.01%,99.43%,C
+P0116,Socks,Clothing,Madurai,9,₹ 574,₹ 776.31,17,19,Supplier B,"₹ 5,166",Low Stock,Slow Moving,0.01%,99.44%,C
+P0745,Rice,Grocery,Chennai,14,₹ 367,₹ 463.23,86,16,Supplier D,"₹ 5,138",Low Stock,Medium Moving,0.01%,99.45%,C
+P0808,Cleaner,Home Care,Chennai,74,₹ 69,₹ 90.08,74,34,Supplier B,"₹ 5,106",Sufficient Stock,Medium Moving,0.01%,99.46%,C
+P0880,Brush,Home Care,Chennai,18,₹ 282,₹ 316.08,24,17,Supplier D,"₹ 5,076",Sufficient Stock,Slow Moving,0.01%,99.47%,C
+P0179,Comb,Personal Care,Madurai,9,₹ 559,₹ 748.44,86,14,Supplier B,"₹ 5,031",Low Stock,Medium Moving,0.01%,99.48%,C
+P0539,Cleaner,Home Care,Coimbatore,39,₹ 129,₹ 155.38,109,27,Supplier D,"₹ 5,031",Sufficient Stock,Fast Moving,0.01%,99.49%,C
+P0624,Sugar,Grocery,Chennai,162,₹ 31,₹ 37.88,97,11,Supplier C,"₹ 5,022",Sufficient Stock,Medium Moving,0.01%,99.50%,C
+P0548,Jeans,Clothing,Chennai,249,₹ 20,₹ 29.97,40,34,Supplier D,"₹ 4,980",Sufficient Stock,Slow Moving,0.01%,99.51%,C
+P0975,T-Shirt,Clothing,Madurai,23,₹ 216,₹ 257.84,77,25,Supplier C,"₹ 4,968",Low Stock,Medium Moving,0.01%,99.52%,C
+P0499,Shampoo,Personal Care,Chennai,42,₹ 118,₹ 159.39,137,16,Supplier B,"₹ 4,956",Sufficient Stock,Fast Moving,0.01%,99.53%,C
+P0674,Lotion,Personal Care,Coimbatore,11,₹ 443,₹ 586.61,85,30,Supplier B,"₹ 4,873",Low Stock,Medium Moving,0.01%,99.54%,C
+P0991,Rice,Grocery,Madurai,152,₹ 32,₹ 46.78,17,14,Supplier C,"₹ 4,864",Sufficient Stock,Slow Moving,0.01%,99.55%,C
+P0385,Mop,Home Care,Madurai,97,₹ 50,₹ 62.08,109,15,Supplier C,"₹ 4,850",Sufficient Stock,Fast Moving,0.01%,99.56%,C
+P0204,Socks,Clothing,Trichy,8,₹ 600,₹ 887.72,39,21,Supplier D,"₹ 4,800",Low Stock,Slow Moving,0.01%,99.57%,C
+P0038,Comb,Personal Care,Coimbatore,170,₹ 28,₹ 41.24,141,13,Supplier B,"₹ 4,760",Sufficient Stock,Fast Moving,0.01%,99.58%,C
+P0486,Jeans,Clothing,Trichy,8,₹ 574,₹ 654.93,91,31,Supplier B,"₹ 4,592",Low Stock,Medium Moving,0.01%,99.59%,C
+P0394,Rice,Grocery,Chennai,59,₹ 77,₹ 100.91,56,10,Supplier C,"₹ 4,543",Sufficient Stock,Medium Moving,0.01%,99.59%,C
+P0911,Charger,Electronics,Madurai,5,₹ 894,"₹ 1,306.10",29,33,Supplier D,"₹ 4,470",Low Stock,Slow Moving,0.01%,99.60%,C
+P0463,Detergent,Home Care,Madurai,33,₹ 135,₹ 154.10,15,28,Supplier D,"₹ 4,455",Sufficient Stock,Slow Moving,0.01%,99.61%,C
+P0261,Cleaner,Home Care,Chennai,190,₹ 23,₹ 25.72,55,21,Supplier A,"₹ 4,370",Sufficient Stock,Medium Moving,0.01%,99.62%,C
+P0592,Socks,Clothing,Madurai,84,₹ 52,₹ 58.37,20,34,Supplier D,"₹ 4,368",Sufficient Stock,Slow Moving,0.01%,99.63%,C
+P0532,Mop,Home Care,Madurai,27,₹ 155,₹ 202.91,4,26,Supplier D,"₹ 4,185",Sufficient Stock,Slow Moving,0.01%,99.64%,C
+P0190,Shirt,Clothing,Trichy,61,₹ 68,₹ 76.51,107,25,Supplier A,"₹ 4,148",Sufficient Stock,Fast Moving,0.01%,99.65%,C
+P0588,Detergent,Home Care,Coimbatore,46,₹ 90,₹ 102.97,34,24,Supplier D,"₹ 4,140",Sufficient Stock,Slow Moving,0.01%,99.66%,C
+P0300,T-Shirt,Clothing,Madurai,33,₹ 124,₹ 157.78,22,27,Supplier D,"₹ 4,092",Sufficient Stock,Slow Moving,0.01%,99.66%,C
+P0747,Brush,Home Care,Chennai,62,₹ 66,₹ 77.15,33,11,Supplier C,"₹ 4,092",Sufficient Stock,Slow Moving,0.01%,99.67%,C
+P0330,Mop,Home Care,Chennai,21,₹ 191,₹ 270.91,144,17,Supplier C,"₹ 4,011",Sufficient Stock,Fast Moving,0.01%,99.68%,C
+P0471,Coffee,Grocery,Chennai,9,₹ 442,₹ 632.22,142,35,Supplier C,"₹ 3,978",Low Stock,Fast Moving,0.01%,99.69%,C
+P0713,Brush,Home Care,Madurai,147,₹ 27,₹ 37.39,127,18,Supplier D,"₹ 3,969",Sufficient Stock,Fast Moving,0.01%,99.70%,C
+P0757,Detergent,Home Care,Chennai,13,₹ 303,₹ 429.85,49,31,Supplier D,"₹ 3,939",Low Stock,Slow Moving,0.01%,99.70%,C
+P0998,Detergent,Home Care,Madurai,163,₹ 23,₹ 29.59,57,16,Supplier B,"₹ 3,749",Sufficient Stock,Medium Moving,0.01%,99.71%,C
+P0663,Face Wash,Personal Care,Trichy,117,₹ 32,₹ 42.16,127,10,Supplier D,"₹ 3,744",Sufficient Stock,Fast Moving,0.01%,99.72%,C
+P0158,Face Wash,Personal Care,Chennai,56,₹ 66,₹ 72.80,101,19,Supplier B,"₹ 3,696",Sufficient Stock,Fast Moving,0.01%,99.73%,C
+P0507,Rice,Grocery,Chennai,146,₹ 25,₹ 30.55,100,33,Supplier C,"₹ 3,650",Sufficient Stock,Fast Moving,0.01%,99.73%,C
+P0696,Socks,Clothing,Trichy,7,₹ 519,₹ 594.34,16,25,Supplier D,"₹ 3,633",Low Stock,Slow Moving,0.01%,99.74%,C
+P0886,Lotion,Personal Care,Chennai,48,₹ 74,₹ 88.20,38,11,Supplier D,"₹ 3,552",Sufficient Stock,Slow Moving,0.01%,99.75%,C
+P0694,Brush,Home Care,Chennai,23,₹ 154,₹ 197.46,119,31,Supplier D,"₹ 3,542",Low Stock,Fast Moving,0.01%,99.75%,C
+P0152,Comb,Personal Care,Chennai,6,₹ 590,₹ 691.58,68,32,Supplier C,"₹ 3,540",Low Stock,Medium Moving,0.01%,99.76%,C
+P0304,Detergent,Home Care,Coimbatore,42,₹ 84,₹ 106.55,111,25,Supplier A,"₹ 3,528",Sufficient Stock,Fast Moving,0.01%,99.77%,C
+P0691,Toothpaste,Personal Care,Coimbatore,18,₹ 195,₹ 256.67,79,11,Supplier B,"₹ 3,510",Sufficient Stock,Medium Moving,0.01%,99.78%,C
+P0520,Cleaner,Home Care,Madurai,56,₹ 61,₹ 68.63,124,21,Supplier B,"₹ 3,416",Sufficient Stock,Fast Moving,0.01%,99.78%,C
+P0609,Brush,Home Care,Madurai,12,₹ 282,₹ 378.55,93,12,Supplier A,"₹ 3,384",Low Stock,Medium Moving,0.01%,99.79%,C
+P0030,Charger,Electronics,Trichy,99,₹ 34,₹ 41.28,67,32,Supplier D,"₹ 3,366",Sufficient Stock,Medium Moving,0.01%,99.80%,C
+P0121,Jacket,Clothing,Coimbatore,18,₹ 181,₹ 270.61,113,19,Supplier D,"₹ 3,258",Low Stock,Fast Moving,0.01%,99.80%,C
+P0714,Comb,Personal Care,Trichy,8,₹ 395,₹ 545.87,9,13,Supplier D,"₹ 3,160",Low Stock,Slow Moving,0.01%,99.81%,C
+P0731,Shampoo,Personal Care,Trichy,22,₹ 142,₹ 193.48,33,30,Supplier B,"₹ 3,124",Low Stock,Slow Moving,0.01%,99.81%,C
+P0630,Jacket,Clothing,Trichy,28,₹ 111,₹ 138.32,105,16,Supplier C,"₹ 3,108",Sufficient Stock,Fast Moving,0.01%,99.82%,C
+P0817,Soap,Home Care,Coimbatore,11,₹ 279,₹ 381.40,16,34,Supplier A,"₹ 3,069",Low Stock,Slow Moving,0.01%,99.83%,C
+P0018,Comb,Personal Care,Trichy,153,₹ 20,₹ 22.16,82,21,Supplier C,"₹ 3,060",Sufficient Stock,Medium Moving,0.01%,99.83%,C
+P0959,Socks,Clothing,Madurai,15,₹ 193,₹ 214.40,83,11,Supplier C,"₹ 2,895",Sufficient Stock,Medium Moving,0.01%,99.84%,C
+P0313,Comb,Personal Care,Coimbatore,27,₹ 107,₹ 124.82,63,29,Supplier A,"₹ 2,889",Low Stock,Medium Moving,0.01%,99.84%,C
+P0089,Flour,Grocery,Coimbatore,38,₹ 74,₹ 83.92,38,17,Supplier A,"₹ 2,812",Sufficient Stock,Slow Moving,0.01%,99.85%,C
+P0144,Tea,Grocery,Coimbatore,16,₹ 171,₹ 230.80,32,28,Supplier C,"₹ 2,736",Low Stock,Slow Moving,0.01%,99.86%,C
+P1000,Rice,Grocery,Chennai,7,₹ 386,₹ 446.59,142,24,Supplier B,"₹ 2,702",Low Stock,Fast Moving,0.01%,99.86%,C
+P0957,Detergent,Home Care,Coimbatore,6,₹ 444,₹ 556.25,135,12,Supplier A,"₹ 2,664",Low Stock,Fast Moving,0.01%,99.87%,C
+P0093,Lotion,Personal Care,Coimbatore,8,₹ 318,₹ 439.72,59,32,Supplier D,"₹ 2,544",Low Stock,Medium Moving,0.01%,99.87%,C
+P0787,T-Shirt,Clothing,Coimbatore,37,₹ 68,₹ 87.20,90,15,Supplier B,"₹ 2,516",Sufficient Stock,Medium Moving,0.01%,99.88%,C
+P0197,Lotion,Personal Care,Coimbatore,9,₹ 279,₹ 346.74,48,34,Supplier A,"₹ 2,511",Low Stock,Slow Moving,0.01%,99.88%,C
+P0634,Socks,Clothing,Madurai,5,₹ 502,₹ 700.79,84,16,Supplier B,"₹ 2,510",Low Stock,Medium Moving,0.01%,99.89%,C
+P0196,Tea,Grocery,Chennai,11,₹ 226,₹ 277.13,51,19,Supplier D,"₹ 2,486",Low Stock,Medium Moving,0.00%,99.89%,C
+P0148,Rice,Grocery,Chennai,23,₹ 107,₹ 149.57,110,21,Supplier B,"₹ 2,461",Sufficient Stock,Fast Moving,0.00%,99.90%,C
+P0293,Comb,Personal Care,Chennai,45,₹ 53,₹ 78.68,80,28,Supplier B,"₹ 2,385",Sufficient Stock,Medium Moving,0.00%,99.90%,C
+P0407,Lotion,Personal Care,Coimbatore,13,₹ 180,₹ 212.80,25,16,Supplier D,"₹ 2,340",Low Stock,Slow Moving,0.00%,99.91%,C
+P0820,Comb,Personal Care,Chennai,25,₹ 89,₹ 116.73,148,32,Supplier B,"₹ 2,225",Low Stock,Fast Moving,0.00%,99.91%,C
+P0839,Rice,Grocery,Coimbatore,32,₹ 66,₹ 93.97,93,28,Supplier A,"₹ 2,112",Sufficient Stock,Medium Moving,0.00%,99.91%,C
+P0679,Comb,Personal Care,Coimbatore,53,₹ 39,₹ 55.37,147,35,Supplier C,"₹ 2,067",Sufficient Stock,Fast Moving,0.00%,99.92%,C
+P0513,Detergent,Home Care,Madurai,80,₹ 24,₹ 33.24,63,30,Supplier D,"₹ 1,920",Sufficient Stock,Medium Moving,0.00%,99.92%,C
+P0692,Coffee,Grocery,Chennai,27,₹ 71,₹ 80.55,98,22,Supplier B,"₹ 1,917",Sufficient Stock,Medium Moving,0.00%,99.93%,C
+P0931,Flour,Grocery,Coimbatore,21,₹ 91,₹ 114.72,86,34,Supplier B,"₹ 1,911",Low Stock,Medium Moving,0.00%,99.93%,C
+P0737,Face Wash,Personal Care,Madurai,4,₹ 476,₹ 647.91,127,10,Supplier A,"₹ 1,904",Low Stock,Fast Moving,0.00%,99.93%,C
+P0203,Toothpaste,Personal Care,Chennai,36,₹ 51,₹ 58.68,112,17,Supplier C,"₹ 1,836",Sufficient Stock,Fast Moving,0.00%,99.94%,C
+P0724,Tea,Grocery,Trichy,13,₹ 138,₹ 173.81,42,19,Supplier D,"₹ 1,794",Low Stock,Slow Moving,0.00%,99.94%,C
+P0132,Soap,Home Care,Coimbatore,11,₹ 163,₹ 244.23,9,13,Supplier A,"₹ 1,793",Low Stock,Slow Moving,0.00%,99.95%,C
+P0687,Socks,Clothing,Coimbatore,26,₹ 67,₹ 74.30,133,34,Supplier C,"₹ 1,742",Low Stock,Fast Moving,0.00%,99.95%,C
+P0730,T-Shirt,Clothing,Chennai,8,₹ 217,₹ 243.64,6,29,Supplier B,"₹ 1,736",Low Stock,Slow Moving,0.00%,99.95%,C
+P0942,Soap,Home Care,Madurai,15,₹ 114,₹ 147.12,108,24,Supplier A,"₹ 1,710",Low Stock,Fast Moving,0.00%,99.96%,C
+P0343,Shirt,Clothing,Chennai,25,₹ 67,₹ 77.03,117,15,Supplier D,"₹ 1,675",Sufficient Stock,Fast Moving,0.00%,99.96%,C
+P0863,Cleaner,Home Care,Chennai,5,₹ 335,₹ 461.05,8,35,Supplier B,"₹ 1,675",Low Stock,Slow Moving,0.00%,99.96%,C
+P0123,Face Wash,Personal Care,Coimbatore,5,₹ 322,₹ 355.24,101,31,Supplier A,"₹ 1,610",Low Stock,Fast Moving,0.00%,99.97%,C
+P0907,Soap,Home Care,Trichy,43,₹ 33,₹ 45.43,122,31,Supplier D,"₹ 1,419",Sufficient Stock,Fast Moving,0.00%,99.97%,C
+P0049,Face Wash,Personal Care,Madurai,29,₹ 48,₹ 63.95,66,18,Supplier A,"₹ 1,392",Sufficient Stock,Medium Moving,0.00%,99.97%,C
+P0386,Socks,Clothing,Coimbatore,8,₹ 172,₹ 223.52,62,27,Supplier D,"₹ 1,376",Low Stock,Medium Moving,0.00%,99.97%,C
+P0501,Cleaner,Home Care,Chennai,22,₹ 58,₹ 67.93,18,18,Supplier A,"₹ 1,276",Sufficient Stock,Slow Moving,0.00%,99.98%,C
+P0153,T-Shirt,Clothing,Trichy,46,₹ 26,₹ 29.32,36,33,Supplier A,"₹ 1,196",Sufficient Stock,Slow Moving,0.00%,99.98%,C
+P0290,Shirt,Clothing,Trichy,23,₹ 52,₹ 65.05,103,25,Supplier A,"₹ 1,196",Low Stock,Fast Moving,0.00%,99.98%,C
+P0076,Flour,Grocery,Trichy,3,₹ 369,₹ 421.48,107,21,Supplier D,"₹ 1,107",Low Stock,Fast Moving,0.00%,99.98%,C
+P0007,Toothpaste,Personal Care,Coimbatore,11,₹ 91,₹ 135.96,58,17,Supplier A,"₹ 1,001",Low Stock,Medium Moving,0.00%,99.99%,C
+P0137,Earphones,Electronics,Madurai,12,₹ 73,₹ 109.17,85,35,Supplier B,₹ 876,Low Stock,Medium Moving,0.00%,99.99%,C
+P0235,Shampoo,Personal Care,Coimbatore,4,₹ 215,₹ 272.52,112,23,Supplier B,₹ 860,Low Stock,Fast Moving,0.00%,99.99%,C
+P0913,Tea,Grocery,Trichy,26,₹ 28,₹ 40.30,110,33,Supplier C,₹ 728,Low Stock,Fast Moving,0.00%,99.99%,C
+P0673,Jeans,Clothing,Trichy,30,₹ 21,₹ 28.35,6,13,Supplier B,₹ 630,Sufficient Stock,Slow Moving,0.00%,99.99%,C
+P0229,Shampoo,Personal Care,Coimbatore,9,₹ 66,₹ 93.82,35,26,Supplier D,₹ 594,Low Stock,Slow Moving,0.00%,99.99%,C
+P0821,Jeans,Clothing,Madurai,1,₹ 570,₹ 836.87,25,32,Supplier D,₹ 570,Low Stock,Slow Moving,0.00%,99.99%,C
+P0023,Toothpaste,Personal Care,Madurai,18,₹ 27,₹ 30.43,15,11,Supplier C,₹ 486,Sufficient Stock,Slow Moving,0.00%,99.99%,C
+P0637,Coffee,Grocery,Coimbatore,17,₹ 28,₹ 38.23,99,31,Supplier C,₹ 476,Low Stock,Medium Moving,0.00%,100.00%,C
+P0361,Jeans,Clothing,Chennai,3,₹ 142,₹ 165.51,35,21,Supplier C,₹ 426,Low Stock,Slow Moving,0.00%,100.00%,C
+P0365,Earphones,Electronics,Madurai,11,₹ 35,₹ 39.14,3,21,Supplier D,₹ 385,Low Stock,Slow Moving,0.00%,100.00%,C
+P0002,Lotion,Personal Care,Madurai,7,₹ 52,₹ 62.04,23,29,Supplier A,₹ 364,Low Stock,Slow Moving,0.00%,100.00%,C
+P0618,Toothpaste,Personal Care,Madurai,1,₹ 329,₹ 390.17,76,20,Supplier A,₹ 329,Low Stock,Medium Moving,0.00%,100.00%,C
+P0488,Jacket,Clothing,Madurai,3,₹ 75,₹ 101.12,64,34,Supplier D,₹ 225,Low Stock,Medium Moving,0.00%,100.00%,C
+P0036,Cleaner,Home Care,Chennai,2,₹ 94,₹ 106.15,117,16,Supplier C,₹ 188,Low Stock,Fast Moving,0.00%,100.00%,C
+P0686,Brush,Home Care,Chennai,1,₹ 138,₹ 189.73,79,29,Supplier A,₹ 138,Low Stock,Medium Moving,0.00%,100.00%,C
+P0881,Jacket,Clothing,Trichy,1,₹ 66,₹ 80.59,64,22,Supplier C,₹ 66,Low Stock,Medium Moving,0.00%,100.00%,C
+P0347,Lotion,Personal Care,Chennai,2,₹ 29,₹ 43.36,87,23,Supplier B,₹ 58,Low Stock,Medium Moving,0.00%,100.00%,C
+P0041,Cleaner,Home Care,Madurai,0,₹ 65,₹ 88.06,85,18,Supplier B,₹ 0,Low Stock,Medium Moving,0.00%,100.00%,C
+P0346,Soap,Home Care,Trichy,0,₹ 117,₹ 132.35,54,28,Supplier B,₹ 0,Low Stock,Medium Moving,0.00%,100.00%,C
+P0949,Keyboard,Electronics,Coimbatore,0,"₹ 1,031","₹ 1,161.96",31,11,Supplier D,₹ 0,Low Stock,Slow Moving,0.00%,100.00%,C
